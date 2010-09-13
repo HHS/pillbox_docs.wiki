@@ -1,0 +1,189 @@
+Content on this page is copied from the National Library of Medicine's Pillbox "API documentation":http://pillbox.nlm.nih.gov/API-documentation.html.
+ 
+h1. Pillbox beta API documentation (2009.12.11)
+
+ 
+h3. Pillbox and the data provided by this API are currently under development and are not intended for clinical use.  This data is presented as part of a research and development effort. Images provided are not part of the FDA Structured Product Label and have not been verified by the manufacturer/labeler.
+ 
+Pillbox beta API v1 is RESTful and output is XML.  All calls require an API key.  Contact "pillbox@mail.nih.gov":mailto:pillbox@mail.nih.gov to request a key.  The number of keys will be limited during the API beta.
+ 
+[INSERT Overview/objectives/limitations (time) of beta]
+[INSERT Post-beta transition plan]
+ 
+h2. Contents
+
+
+    Base URL
+    Params
+    Example API calls
+    Param definitions
+    Output
+    Schema dictionary
+    Image URIs
+    Known limitations
+    Scheduled API upgrades
+
+ 
+h2. 1. Base URL
+
+"http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php
+ 
+h2. 2. Params
+
+key – Security key required for API access
+shape – FDA SPL code for shape of pill (see definition below)
+color – FDA SPL code for color of pill (see definition below)
+score – Numeric value for FDA score value for pill
+size – Numeric value (whole number) for size in mm of pill. Search +/- 2 mm
+ingredient – Name of active ingredient.  Currently only one ingredient may be searched in each call.  There is currently no spellchecker.
+prodcode – FDA 9-digit Product Code in dashed format
+has_image – If 0, no image. If 1, image exists.
+ 
+ 
+h2. 3. Example API calls
+
+Search for round, white pills containing “aspirin” as an ingredient.
+"http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?key=12345&shape=C48348&color=C48325&ingredient=aspirin":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?key=12345&shape=C48348&color=C48325&ingredient=aspirin
+ 
+Search for pill with FDA Product Code 0078-0176
+"http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?prodcode=0078-0176&key=12345":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?prodcode=0078-0176&key=12345
+ 
+h2. 4. Param definitions
+
+h3. Shape
+FDA form and submission requirements for "shape":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071802.htm.
+ 
+FDA SPL codes for "shape":http://www.fda.gov/ForIndustry/DataStandards/StructuredProductLabeling/ucm162047.htm. 
+BULLET C48335
+CAPSULE C48336
+CLOVER C48337
+DIAMOND C48338
+DOUBLE CIRCLE C48339
+FREEFORM C48340
+GEAR C48341
+HEPTAGON (7 sided) C48342
+HEXAGON (6 sided) C48343
+OCTAGON (8 sided) C48344
+OVAL C48345
+PENTAGON (5 sided) C48346
+RECTANGLE C48347
+ROUND C48348
+SEMI-CIRCLE C48349
+SQUARE C48350
+TEAR C48351
+TRAPEZOID C48352
+TRIANGLE C48353
+ 
+h3. Color
+FDA form and submission requirements for "color":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071794.htm.
+ 
+FDA SPL codes for "color":http://www.fda.gov/forindustry/datastandards/structuredproductlabeling/ucm162043.htm.
+BLACK C48323
+BLUE C48333
+BROWN C48332
+GRAY C48324
+GREEN C48329
+ORANGE C48331
+PINK C48328
+PURPLE C48327
+RED C48326
+TURQUOISE C48334
+WHITE C48325
+YELLOW C48330
+ 
+h3. Score
+FDA form and submission requirements for "score":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071805.htm. 
+ 
+[from above link]
+Description:  A characteristic of an oral solid dosage form of a medicinal product, specifying the number of equal pieces that the solid dosage form can be divided into using score line(s).
+Example: One score line creating two equal pieces is given a value of 2, two parallel score lines creating three equal pieces is given a value of 3.
+Constraints: Whether three parallel score lines create four equal pieces or two intersecting score lines create two equal pieces using one score line and four equal pieces using both score lines, both have the scoring value of 4. Solid dosage forms that are not scored are given a value of 1. Solid dosage forms that can only be divided into unequal pieces are given a null-value with nullFlavor other (OTH).
+ 
+h3. Size
+FDA form and submission requirements for "size":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071800.htm.
+ 
+[from above link]
+Description;  A characteristic of an oral solid dosage form of a medicinal product, specifying the longest single dimension of the solid dosage form as a physical quantity in the dimension of length (e.g., 3 mm).
+Example: SPLSIZE for a rectangular shaped tablet is the length and SPLSIZE for a round shaped tablet is the diameter.
+Constraints: The length is always in millimeters and should be rounded to the nearest whole millimeter.
+ 
+ 
+h2. 5. Output (XML) 
+
+&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
+&lt;Pills&gt;
+&lt;disclaimer&gt;Pillbox and the data provided by this API are currently under development and are not intended for clinical use.  This data is presented as part of a research and development effort. Images provided are not part of the FDA Structured Product Label and have not been verified by the manufacturer/labeler.&lt;/disclaimer&gt;
+&lt;pill&gt;
+      &lt;SPL_ID&gt;1845&lt;/SPL_ID&gt;
+      &lt;PRODUCT_CODE&gt;0089-0231&lt;/PRODUCT_CODE&gt;
+      &lt;NDC9&gt;000890231&lt;/NDC9&gt;
+      &lt;SPLCOLOR&gt;C48325&lt;/SPLCOLOR&gt;
+      &lt;SPLIMPRINT&gt;NORGESIC;3M&lt;/SPLIMPRINT&gt;
+      &lt;SPLSHAPE&gt;C48348&lt;/SPLSHAPE&gt;
+     &lt;SPLSIZE&gt;11.00&lt;/SPLSIZE&gt;
+     &lt;SPLSCORE&gt;1&lt;/SPLSCORE&gt;
+     &lt;RXCUI&gt;211468&lt;/RXCUI&gt;
+     &lt;RXTTY&gt;SBD&lt;/RXTTY&gt;
+     &lt;RXSTRING&gt;Aspirin 385 MG / Caffeine 30 MG / Orphenadrine 25 MG Oral Tablet [Norgesic]&lt;/RXSTRING&gt;
+     &lt;INGREDIENTS&gt;Aspirin; Caffeine; Orphenadrine&lt;/INGREDIENTS&gt;
+     &lt;HAS_IMAGE&gt;0&lt;/HAS_IMAGE&gt;
+     &lt;image_id&gt;&lt;/image_id&gt;
+     &lt;SETID&gt;a7fa86b5-2154-4b17-9265-8a5411c88d5d&lt;/SETID&gt;
+&lt;/pill&gt;
+&lt;pill&gt; 
+     &lt;SPL_ID&gt;&lt;/SPL_ID&gt; 
+     &lt;PRODUCT_CODE&gt;00182-0444&lt;/PRODUCT_CODE&gt; &lt;NDC9&gt;001820444&lt;/NDC9&gt;
+     &lt;SPLCOLOR&gt;C48325&lt;/SPLCOLOR&gt;
+     &lt;SPLIMPRINT&gt;ASPIRIN44 157&lt;/SPLIMPRINT&gt;
+     &lt;SPLSHAPE&gt;C48348&lt;/SPLSHAPE&gt;
+     &lt;SPLSIZE&gt;11.00&lt;/SPLSIZE&gt; 
+     &lt;SPLSCORE&gt;1&lt;/SPLSCORE&gt;
+     &lt;RXCUI&gt;212033&lt;/RXCUI&gt;
+     &lt;RXTTY&gt;SCD&lt;/RXTTY&gt;
+     &lt;RXSTRING&gt;Aspirin 325 MG Oral Tablet&lt;/RXSTRING&gt;
+     &lt;INGREDIENTS&gt;Aspirin&lt;/INGREDIENTS&gt;
+     &lt;HAS_IMAGE&gt;1&lt;/HAS_IMAGE&gt; 
+     &lt;image_id&gt;000098&lt;/image_id&gt;
+&lt;SETID&gt;&lt;/SETID&gt;
+&lt;/pill&gt;
+&lt;/Pills&gt;
+
+h2. 6. Schema dictionary
+
+Fields marked with (*) are not currently active and will become available by January 2010.
+
+[BROKEN]
+ 
+h2. 7. Image URIs
+
+Images are available in four sizes and are not returned with output. 
+ 
+super_small – 91 x 65 (this image size is currently .png)
+"http://pillbox.nlm.nih.gov/assets/super_small/&lt;image_id&gt;ss.png":http://pillbox.nlm.nih.gov/assets/super_small/%3Cimage_id%3Ess.png
+ 
+small – 161 x 115
+"http://pillbox.nlm.nih.gov/assets/small/&lt;image_id&gt;sm.jpg":http://pillbox.nlm.nih.gov/assets/small/%3cimage_id%3esm.jpg
+ 
+medium – 448 x 320
+"http://pillbox.nlm.nih.gov/assets/medium/&lt;image_id&gt;md.jpg":http://pillbox.nlm.nih.gov/assets/medium/%3cimage_id%3emd.jpg
+ 
+large – 840 x 600
+"http://pillbox.nlm.nih.gov/assets/large/&lt;image_id&gt;lg.jpg":http://pillbox.nlm.nih.gov/assets/large/%3cimage_id%3elg.jpg
+ 
+Examples:
+"http://pillbox.nlm.nih.gov/assets/super_small/000551ss.png":http://pillbox.nlm.nih.gov/assets/super_small/000551ss.png
+"http://pillbox.nlm.nih.gov/assets/small/000551sm.jpg":http://pillbox.nlm.nih.gov/assets/small/000551sm.jpg
+"http://pillbox.nlm.nih.gov/assets/medium/000551md.jpg":http://pillbox.nlm.nih.gov/assets/medium/000551md.jpg
+"http://pillbox.nlm.nih.gov/assets/large/000551lg.jpg":http://pillbox.nlm.nih.gov/assets/large/000551lg.jpg
+ 
+h2. 8. Known limitations
+
+Images are available for only ~800 records of the ~6,000 in Pillbox.  ~1,000 new images are scheduled to be added by March 2010.  Remaining images will follow in 8-12 months.
+Imprint search is currently unavailable.  Will be added in next API release (December 2010)
+
+ 
+h2. 9. Scheduled API upgrades
+
+Schema upgrades [insert]
+Param upgrades [insert]
+imprint
