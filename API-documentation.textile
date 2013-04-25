@@ -4,15 +4,14 @@ h1. Pillbox beta API documentation
  
 h3. The Pillbox RESTful API identifies unknown pills based on how they look, their ingredients, and a few other criteria.  The API returns XML for all pills that match the search parameters.  For each of those possible matches, the API provides detailed information about the look of the pill, it's ingredients, and information that can be used to link to the drug label or other pharmacy information resources.  Additionally images of pills are also returned.  This feature is currently limited to a very small number of records (see next steps).
 
-Pillbox's API is RESTful and output is XML.  All calls require an API key.  Contact "pillbox@mail.nih.gov":mailto:pillbox@mail.nih.gov to request a key.
+h3. Pillbox's API is RESTful and output is XML.  All calls require an API key.  Contact "pillbox@mail.nih.gov":mailto:pillbox@mail.nih.gov to request a key.
 
 h2. WARNING
 
 h3. Pillbox's data is created by mashing drug information resources from the Food and Drug Administration and National Library of Medicine at the National Institutes of Health.  This information has been reformatted to make it easier to work with but its content has not been altered or verified by FDA or National Library of Medicine. The information available through this API may not be the labeling on currently distributed products or identical to the labeling that is approved. 
 
-The majority of images provided were created through a National Library of Medicine/Food and Drug Administration partnership but are not part of the FDA Structured Product Label and have not been verified by the manufacturer/labeler.  [more info link]
+h3. The majority of images provided were created through a National Library of Medicine/Food and Drug Administration partnership but are not part of the FDA Structured Product Label and have not been verified by the manufacturer/labeler.  [more info link]
 
-.
  
 [INSERT Overview/objectives/limitations (time) of beta]
 [INSERT Post-beta transition plan]
