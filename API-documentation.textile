@@ -8,7 +8,7 @@ h3. Pillbox's API is RESTful and output is XML.  All calls require an API key.  
 
 h2. WARNING
 
-h3. Pillbox's data is created by mashing drug information resources from the Food and Drug Administration and National Library of Medicine at the National Institutes of Health.  This information has been reformatted to make it easier to work with but its content has not been altered or verified by FDA or National Library of Medicine. The information available through this API may not be the labeling on currently distributed products or identical to the labeling that is approved. 
+h3. Pillbox's data is created by combining drug information resources from the Food and Drug Administration and National Library of Medicine at the National Institutes of Health.  This information has been reformatted to make it easier to work with but its content has not been altered or verified by FDA or National Library of Medicine. The information available through this API may not be the labeling on currently distributed products or identical to the labeling that is approved. 
 
 h3. The majority of images provided were created through a National Library of Medicine/Food and Drug Administration partnership but are not part of the FDA Structured Product Label and have not been verified by the manufacturer/labeler.  [more info link]
 
