@@ -16,7 +16,6 @@ h3. The majority of images provided were created through a National Library of M
  
 h2. Contents
 
-
     Base URL
     Params
     Example API calls
