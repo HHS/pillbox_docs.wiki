@@ -20,7 +20,7 @@ h2. Contents
     "Params":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#2-params
     "Example API calls":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#3-example-api-calls
     "Param definitions":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#4-param-definitions
-    "Output":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#5-output
+    "Output":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#5-output-xml
     "Schema dictionary":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#6-schema-dictionary
     "Image URIs":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#7-image-uris
     "Known limitations":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#8-known-limitations
