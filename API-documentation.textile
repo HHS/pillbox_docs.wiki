@@ -1,4 +1,4 @@
-Content on this page is modified from the National Library of Medicine's Pillbox "API documentation":http://pillbox.nlm.nih.gov/API-documentation.html.
+Content on this page references the National Library of Medicine's Pillbox "API documentation":http://pillbox.nlm.nih.gov/API-documentation.html. It's here on this wiki until we have an official Pillbox repo.
  
 h1. Pillbox beta API documentation
  
@@ -10,11 +10,9 @@ h2. WARNING
 
 h3. Pillbox's data is created by combining drug information resources from the Food and Drug Administration and National Library of Medicine at the National Institutes of Health.  This information has been reformatted to make it easier to work with but its content has not been altered or verified by FDA or National Library of Medicine. The information available through this API may not be the labeling on currently distributed products or identical to the labeling that is approved. 
 
-h3. The majority of images provided were created through a National Library of Medicine/Food and Drug Administration partnership but are not part of the FDA Structured Product Label and have not been verified by the manufacturer/labeler.  [more info link]
+h3. The majority of images provided were created through a National Library of Medicine/Food and Drug Administration partnership.  Most are not part of the FDA Structured Product Label and have not yet been verified by the manufacturer/labeler.
 
- 
-[INSERT Overview/objectives/limitations (time) of beta]
-[INSERT Post-beta transition plan]
+
  
 h2. Contents
 
@@ -32,7 +30,7 @@ h2. Contents
  
 h2. 1. Base URL
 
-"http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php
+"http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php
  
 h2. 2. Params
 
@@ -49,6 +47,8 @@ has_image – If 0, no image. If 1, image exists.
 h2. 3. Example API calls
 
 Search for round, white pills containing “aspirin” as an ingredient.
+FDA coding for round = C48348
+FDA coding for white = C48325
 "http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?key=12345&shape=C48348&color=C48325&ingredient=aspirin":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?key=12345&shape=C48348&color=C48325&ingredient=aspirin
  
 Search for pill with FDA Product Code 0078-0176
@@ -156,15 +156,19 @@ h2. 5. Output (XML)
 
 h2. 6. Schema dictionary
 
-Fields marked with (*) are not currently active and will become available by January 2010.
-
 [BROKEN]
  
 h2. 7. Image URIs
 
-Images are available in four sizes and are not returned with output. 
+Images are available in four sizes and are not returned with output. Use a separate call for images.
+
+Pillbox currently contains images in two formats.  Images with black backgrounds were created by NLM prior to the development of the NLM "SPLIMAGE specification":http://dailymed.nlm.nih.gov/dailymed/splimagesspec.cfm. Images with gray backgrounds and rulers conform to the SPLIMAGE specification.
+
+Full image set downloads will be available soon.
  
-super_small – 91 x 65 (this image size is currently .png)
+In a future release, image files will only be available in full-size (large - 1024x768) and thumbnail (dimensions TBD) sizes having a 4:3 aspect ratio.
+
+super_small – 91 x 65 (this image size is .png)
 "http://pillbox.nlm.nih.gov/assets/super_small/&lt;image_id&gt;ss.png":http://pillbox.nlm.nih.gov/assets/super_small/%3Cimage_id%3Ess.png
  
 small – 161 x 115
@@ -173,7 +177,7 @@ small – 161 x 115
 medium – 448 x 320
 "http://pillbox.nlm.nih.gov/assets/medium/&lt;image_id&gt;md.jpg":http://pillbox.nlm.nih.gov/assets/medium/%3cimage_id%3emd.jpg
  
-large – 840 x 600
+large – 1024x768
 "http://pillbox.nlm.nih.gov/assets/large/&lt;image_id&gt;lg.jpg":http://pillbox.nlm.nih.gov/assets/large/%3cimage_id%3elg.jpg
  
 Examples:
@@ -184,12 +188,8 @@ Examples:
  
 h2. 8. Known limitations
 
-Images are available for only ~800 records of the ~6,000 in Pillbox.  ~1,000 new images are scheduled to be added by March 2010.  Remaining images will follow in 8-12 months.
-Imprint search is currently unavailable.  Will be added in next API release (December 2010)
+Images are currently available for only ~2100 of the 12,000 unique products in Pillbox.  Because many medications are relabeled and/or redistributed, which requires a separate drug label, the total number of records in Pillbox is ~30,000.
 
- 
-h2. 9. Scheduled API upgrades
+h2. 9. Planned API/data upgrades
 
-Schema upgrades [insert]
-Param upgrades [insert]
-imprint
+Pillbox will soon add a unique product database, where pills will be grouped by their physical appearance and ingredients.  For example, when you search for a round, brown, ibuprofen, that is marked "I2" there will be only match, as opposoed to the 40+ matches currently.  A link will connect that record to all Pillbox records and drug labels for that particular product.
