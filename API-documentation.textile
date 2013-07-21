@@ -192,4 +192,4 @@ Images are currently available for only ~2100 of the 12,000 unique products in P
 
 h2. 9. Planned API/data upgrades
 
-Pillbox will soon add a unique product database, where pills will be grouped by their physical appearance and ingredients.  For example, when you search for a round, brown, ibuprofen, that is marked "I2" there will be only match, as opposoed to the 40+ matches currently.  A link will connect that record to all Pillbox records and drug labels for that particular product.
+Pillbox will soon add a unique product database, where pills will be grouped by their physical appearance and ingredients.  For example, when you search for a round, brown, ibuprofen, that is marked "I2" there will be only match, as opposed to the 40+ matches currently.  A link will connect that record to all Pillbox records and drug labels for that particular product.
