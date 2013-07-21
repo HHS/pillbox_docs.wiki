@@ -1,6 +1,6 @@
 Content on this page references the National Library of Medicine's Pillbox "API documentation":http://pillbox.nlm.nih.gov/API-documentation.html. It's here on this wiki until we have an official Pillbox repo.
  
-h1. Pillbox beta API documentation
+h1. Overview
  
 h3. The Pillbox RESTful API identifies unknown pills based on how they look, their ingredients, and a few other criteria.  The API returns XML for all pills that match the search parameters.  For each of those possible matches, the API provides detailed information about the look of the pill, it's ingredients, and information that can be used to link to the drug label or other pharmacy information resources.  Additionally images of pills are also returned.  This feature is currently limited to a very small number of records (see next steps).
 
