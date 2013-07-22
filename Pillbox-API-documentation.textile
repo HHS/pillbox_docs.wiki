@@ -175,7 +175,7 @@ Pillbox currently contains images in two formats.  Images with black backgrounds
 
 Full image set downloads will be available soon.
  
-In a future release, image files will only be available in full-size (large - 1024x768) and thumbnail (dimensions TBD) sizes having a 4:3 aspect ratio.
+In a future release image files will only be available in full-size (large - 1024x768) and thumbnail (dimensions TBD) sizes having a 4:3 aspect ratio.
 
 super_small – 91 x 65 (this image size is .png)
 "http://pillbox.nlm.nih.gov/assets/super_small/&lt;image_id&gt;ss.png":http://pillbox.nlm.nih.gov/assets/super_small/%3Cimage_id%3Ess.png
