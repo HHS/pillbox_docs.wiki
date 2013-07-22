@@ -24,7 +24,7 @@ h3. Physical appearance data (imprint, color, shape, size, score) for records wh
 
 
  
-h2. Contents
+h1. Contents
 
 h3.    "Base URL":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#1-base-url
    "Params":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#2-params
