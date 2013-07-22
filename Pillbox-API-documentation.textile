@@ -16,7 +16,7 @@ Pillbox's data is created by combining drug information resources from the Food 
 
 h2. Pill images
 
-The majority of images provided by Pillbox were created through a National Library of Medicine/Food and Drug Administration partnership.  Most are not yet part of the FDA Structured Product Labels (drug labels) and have not yet been verified by the manufacturer/labeler.
+Pillbox currently contains 2,159 pill images.  While all of images provided by Pillbox were created through a National Library of Medicine/Food and Drug Administration partnership, most are not yet part of the FDA Structured Product Labels (drug labels) and have not yet been verified by the manufacturer/labeler.
 
 h2. Corrections to data
 
