@@ -2,25 +2,25 @@ Content on this page references the National Library of Medicine's Pillbox "API 
  
 h1. Overview
  
-h3. The Pillbox API identifies unknown pills based on how they look, their ingredients, and a few other criteria.  It also answers questions like "What pills contain acetaminophen?" or "What pills contain lactose as an inactive ingredient?" For those interest in pharmacy informatics, Pillbox will tell you the "RXCUI":http://www.nlm.nih.gov/research/umls/rxnorm/overview.html or "NDC":http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm for a pill or tell you what the pill is if you have either of those numbers.
+The Pillbox API identifies unknown pills based on how they look, their ingredients, and a few other criteria.  It also answers questions like "What pills contain acetaminophen?" or "What pills contain lactose as an inactive ingredient?" For those interest in pharmacy informatics, Pillbox will tell you the "RXCUI":http://www.nlm.nih.gov/research/umls/rxnorm/overview.html or "NDC":http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm for a pill or tell you what the pill is if you have either of those numbers.
 
-h3. The REST API returns XML for all pills that match the search parameters.  For each of those possible matches, the API provides detailed information about the look of the pill, it's ingredients, and information that can be used to link to the drug label or other pharmacy information resources.  Additionally images of pills are also returned.  This feature is currently limited to a small number of records (see "Known limitations":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#8-known-limitations).
+The REST API returns XML for all pills that match the search parameters.  For each of those possible matches, the API provides detailed information about the look of the pill, it's ingredients, and information that can be used to link to the drug label or other pharmacy information resources.  Additionally images of pills are also returned.  This feature is currently limited to a small number of records (see "Known limitations":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#8-known-limitations).
 
 h2. API keys
 
-h3. All calls require an API key.  Contact "pillbox@mail.nih.gov":mailto:pillbox@mail.nih.gov to request a key.  We apologize for the inconvenient process. We're working to implement an automated key registration system. 
+All calls require an API key.  Contact "pillbox@mail.nih.gov":mailto:pillbox@mail.nih.gov to request a key.  We apologize for the inconvenient process. We're working to implement an automated key registration system. 
 
 h2. WARNING
 
-h3. Pillbox's data is created by combining drug information resources from the Food and Drug Administration and National Library of Medicine at the National Institutes of Health.  This information has been reformatted to make it easier to work with but its content has not been altered or verified by FDA or National Library of Medicine. The information available through this API may not be the labeling on currently distributed products or identical to the labeling that is approved. 
+Pillbox's data is created by combining drug information resources from the Food and Drug Administration and National Library of Medicine at the National Institutes of Health.  This information has been reformatted to make it easier to work with but its content has not been altered or verified by FDA or National Library of Medicine. The information available through this API may not be the labeling on currently distributed products or identical to the labeling that is approved. 
 
 h2. Pill images
 
-h3. The majority of images provided by Pillbox were created through a National Library of Medicine/Food and Drug Administration partnership.  Most are not yet part of the FDA Structured Product Labels (drug labels) and have not yet been verified by the manufacturer/labeler.
+The majority of images provided by Pillbox were created through a National Library of Medicine/Food and Drug Administration partnership.  Most are not yet part of the FDA Structured Product Labels (drug labels) and have not yet been verified by the manufacturer/labeler.
 
 h2. Corrections to data
 
-h3. Physical appearance data (imprint, color, shape, size, score) for records which have an image have been checked against that images.  In cases where the physical characteristics data has been found to be in error, data have been changed to the correct value.  A table of changes made is available at "Pillbox":http://pillbox.nlm.nih.gov/API-documentation.html.
+Physical appearance data (imprint, color, shape, size, score) for records which have an image have been checked against that images.  In cases where the physical characteristics data has been found to be in error, data have been changed to the correct value.  A table of changes made is available at "Pillbox":http://pillbox.nlm.nih.gov/API-documentation.html.
 
 
  
