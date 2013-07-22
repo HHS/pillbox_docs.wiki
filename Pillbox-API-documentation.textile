@@ -2,7 +2,9 @@ Content on this page references the National Library of Medicine's Pillbox "API 
  
 h1. Overview
  
-h3. The Pillbox RESTful API identifies unknown pills based on how they look, their ingredients, and a few other criteria.  The API returns XML for all pills that match the search parameters.  For each of those possible matches, the API provides detailed information about the look of the pill, it's ingredients, and information that can be used to link to the drug label or other pharmacy information resources.  Additionally images of pills are also returned.  This feature is currently limited to a small number of records (see "Known limitations":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#8-known-limitations).
+h3. The Pillbox RESTful API identifies unknown pills based on how they look, their ingredients, and a few other criteria.  It also answers questions like "What pills contain acetaminophen?" or "What pills contain lactose as an inactive ingredient?" For those interest in pharmacy informatics, Pillbox will tell you the RXCUI or National Drug Code for a pill or tell you what the pill is if you have either of those numbers.
+
+h3. The API returns XML for all pills that match the search parameters.  For each of those possible matches, the API provides detailed information about the look of the pill, it's ingredients, and information that can be used to link to the drug label or other pharmacy information resources.  Additionally images of pills are also returned.  This feature is currently limited to a small number of records (see "Known limitations":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#8-known-limitations).
 
 h3. Pillbox's API is RESTful and output is XML.  All calls require an API key.  Contact "pillbox@mail.nih.gov":mailto:pillbox@mail.nih.gov to request a key.
 
