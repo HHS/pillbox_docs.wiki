@@ -12,6 +12,8 @@ h3. Pillbox's data is created by combining drug information resources from the F
 
 h3. The majority of images provided were created through a National Library of Medicine/Food and Drug Administration partnership.  Most are not part of the FDA Structured Product Label and have not yet been verified by the manufacturer/labeler.
 
+h3. Physical appearance data (imprint, color, shape, size, score) for records which have an image have been checked against that images.  In cases where the physical characteristics data has been found to be in error, data have been changed to the correct value.  A table of changes made is available at "Pillbox":http://pillbox.nlm.nih.gov/API-documentation.html.
+
 
  
 h2. Contents
