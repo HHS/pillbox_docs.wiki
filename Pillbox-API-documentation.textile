@@ -26,15 +26,15 @@ Physical appearance data (imprint, color, shape, size, score) for records which 
  
 h1. Contents
 
-h3.    "Base URL":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#1-base-url
-   "Params":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#2-params
-   "Example API calls":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#3-example-api-calls
-    "Param definitions":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#4-param-definitions
-    "Output":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#5-output-xml
-    "Schema dictionary":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#6-schema-dictionary
-    "Image URIs":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#7-image-uris
-    "Known limitations":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#8-known-limitations
-    "Planned API upgrades":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#9-planned-apidata-upgrades
+h3.    "1. Base URL":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#1-base-url
+   "2. Params":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#2-params
+   "3. Example API calls":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#3-example-api-calls
+    "4. Param definitions":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#4-param-definitions
+    "5. Output":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#5-output-xml
+    "6. Schema dictionary":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#6-schema-dictionary
+    "7. Image URIs":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#7-image-uris
+    "8. Known limitations":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#8-known-limitations
+    "9. Planned API upgrades":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#9-planned-apidata-upgrades
 
  
 h2. 1. Base URL
