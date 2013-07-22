@@ -1,4 +1,4 @@
-Content on this page references the National Library of Medicine's Pillbox "API documentation":http://pillbox.nlm.nih.gov/API-documentation.html. It's here on this wiki until we have an official Pillbox repo.
+Content on this page references the National Library of Medicine's Pillbox "API documentation":http://pillbox.nlm.nih.gov/API-documentation.html. It's here on this wiki until there is an official Pillbox repo.
  
 h1. Overview
  
