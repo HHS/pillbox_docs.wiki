@@ -41,18 +41,25 @@ h2. 1. Base URL
 
 "http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php
  
-h2. 2. Params
+h2. 2. Parameters
 
+Text in brackets indicate the fields in the Pillbox data schema searched by each parameter.
+
+author - Drug label author [author]
+color – FDA SPL code for color of pill (see definition below) [SPLCOLOR]
+dea - DEA Schedule [DEA_SCHEDULE_CODE]
+has_image – If 0, no image. If 1, image exists [HAS_IMAGE]
+imprint - Text appearing on the pill [SPLIMPRINT]
+inactive - Name of inactive ingredient [SPL_INACTIVE_ING]
+ingredient – Name of active ingredient.  Currently only one ingredient may be searched in each call.  There is currently no spellchecker. INGREDIENTS and [RXSTRING]
 key – Security key required for API access
-shape – FDA SPL code for shape of pill (see definition below)
-color – FDA SPL code for color of pill (see definition below)
-score – Numeric value for FDA score value for pill
-size – Numeric value (whole number) for size in mm of pill. Search +/- 2 mm
-ingredient – Name of active ingredient.  Currently only one ingredient may be searched in each call.  There is currently no spellchecker.
-prodcode – FDA 9-digit Product Code in dashed format
-has_image – If 0, no image. If 1, image exists.
- 
- 
+lower_limit - starting record for paginated results (must be <=201)
+prodcode – FDA 9-digit Product Code in dashed format [PRODUCT_CODE]
+rxcui - RxNorm Concept Unique Identifier (RXCUI) [RXCUI]
+score – Numeric value for FDA score value for pill [SPLSCORE]
+shape – FDA SPL code for shape of pill (see definition below) [SPLSHAPE]
+size – Numeric value (whole number) for size in mm of pill. Search +/- 2 mm [SPLSIZE]
+  
 h2. 3. Example API calls
 
 Search for round, white pills containing “aspirin” as an ingredient.
@@ -63,9 +70,45 @@ FDA coding for white = C48325
 Search for pill with FDA Product Code 0078-0176
 "http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?prodcode=0078-0176&key=12345":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?prodcode=0078-0176&key=12345
  
-h2. 4. Param definitions
+h2. 4. Parameter definitions
 
-h3. Shape
+Text in brackets indicate the fields in the Pillbox data schema searched by each parameter.
+
+h3. author [author]
+
+Searches for a specific drug label author (company).
+
+h3. color [SPLCOLOR]
+
+FDA form and submission requirements for "color":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071794.htm.
+
+h3. dea [DEA_SCHEDULE_CODE]
+
+[from "US Department of Justice":http://www.deadiversion.usdoj.gov/schedules/]
+Drugs and other substances that are considered controlled substances under the Controlled Substances Act (CSA) are divided into five schedules.  An updated and complete list of the schedules is published annually in Title 21 Code of Federal Regulations (C.F.R.) §§ 1308.11 through 1308.15.  Substances are placed in their respective schedules based on whether they have a currently accepted medical use in treatment in the United States, their relative abuse potential, and likelihood of causing dependence when abused.  Some examples of the drugs in each schedule are listed below.
+
+FDA form and submission requirements for "DEA schedule":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071816.htm.
+CI	Schedule IC48672
+CII	Schedule II	C48675
+CIII	Schedule III	C48676
+CIV	Schedule IV	C48677
+CV	Schedule V	C48679
+not scheduled           NULL
+
+h3. lower_limit
+
+The API returns a maximum of 200 results, regardless of the total number of results indicates.  lower_limit specifies a starting record for paginated results.  It's value must be greater than or equal to 201.  Developers who want the full data set may download it at [LINK].
+
+h3. score [SPLSCORE]
+
+FDA form and submission requirements for "score":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071805.htm. 
+ 
+[from above link]
+Description:  A characteristic of an oral solid dosage form of a medicinal product, specifying the number of equal pieces that the solid dosage form can be divided into using score line(s).
+Example: One score line creating two equal pieces is given a value of 2, two parallel score lines creating three equal pieces is given a value of 3.
+Constraints: Whether three parallel score lines create four equal pieces or two intersecting score lines create two equal pieces using one score line and four equal pieces using both score lines, both have the scoring value of 4. Solid dosage forms that are not scored are given a value of 1. Solid dosage forms that can only be divided into unequal pieces are given a null-value with nullFlavor other (OTH).
+
+h3. shape [SPLSHAPE]
 FDA form and submission requirements for "shape":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071802.htm.
  
 FDA SPL codes for "shape":http://www.fda.gov/ForIndustry/DataStandards/StructuredProductLabeling/ucm162047.htm. 
@@ -89,9 +132,6 @@ TEAR C48351
 TRAPEZOID C48352
 TRIANGLE C48353
  
-h3. Color
-FDA form and submission requirements for "color":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071794.htm.
- 
 FDA SPL codes for "color":http://www.fda.gov/forindustry/datastandards/structuredproductlabeling/ucm162043.htm.
 BLACK C48323
 BLUE C48333
@@ -106,15 +146,7 @@ TURQUOISE C48334
 WHITE C48325
 YELLOW C48330
  
-h3. Score
-FDA form and submission requirements for "score":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071805.htm. 
- 
-[from above link]
-Description:  A characteristic of an oral solid dosage form of a medicinal product, specifying the number of equal pieces that the solid dosage form can be divided into using score line(s).
-Example: One score line creating two equal pieces is given a value of 2, two parallel score lines creating three equal pieces is given a value of 3.
-Constraints: Whether three parallel score lines create four equal pieces or two intersecting score lines create two equal pieces using one score line and four equal pieces using both score lines, both have the scoring value of 4. Solid dosage forms that are not scored are given a value of 1. Solid dosage forms that can only be divided into unequal pieces are given a null-value with nullFlavor other (OTH).
- 
-h3. Size
+h3. size [SPLSIZE]
 FDA form and submission requirements for "size":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071800.htm.
  
 [from above link]
