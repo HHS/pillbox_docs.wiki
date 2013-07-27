@@ -40,27 +40,8 @@ h3.    "1. Base URL":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-d
 h2. 1. Base URL
 
 "http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php
- 
-h2. 2. Parameters
 
-Text in brackets indicate the fields in the Pillbox data schema searched by each parameter.
-
-author - Drug label author [author]
-color – FDA SPL code for color of pill (see definition below) [SPLCOLOR]
-dea - DEA Schedule [DEA_SCHEDULE_CODE]
-has_image – If 0, no image. If 1, image exists [HAS_IMAGE]
-imprint - Text appearing on the pill [SPLIMPRINT]
-inactive - Name of inactive ingredient [SPL_INACTIVE_ING]
-ingredient – Name of active ingredient.  Currently only one ingredient may be searched in each call.  There is currently no spellchecker. INGREDIENTS and [RXSTRING]
-key – Security key required for API access
-lower_limit - starting record for paginated results (must be <=201)
-prodcode – FDA 9-digit Product Code in dashed format [PRODUCT_CODE]
-rxcui - RxNorm Concept Unique Identifier (RXCUI) [RXCUI]
-score – Numeric value for FDA score value for pill [SPLSCORE]
-shape – FDA SPL code for shape of pill (see definition below) [SPLSHAPE]
-size – Numeric value (whole number) for size in mm of pill. Search +/- 2 mm [SPLSIZE]
-  
-h2. 3. Example API calls
+h2. 2. Example API calls
 
 Search for round, white pills containing “aspirin” as an ingredient.
 FDA coding for round = C48348
@@ -69,7 +50,26 @@ FDA coding for white = C48325
  
 Search for pill with FDA Product Code 0078-0176
 "http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?prodcode=0078-0176&key=12345":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?prodcode=0078-0176&key=12345
- 
+
+h2. 3. Parameters
+
+Text in brackets indicate the fields in the Pillbox data schema searched by each parameter.
+
+author - drug label author [author]
+color – FDA SPL code for color of pill (see definition below) [SPLCOLOR]
+dea - DEA Schedule [DEA_SCHEDULE_CODE]
+has_image – search for records with or without pill images [HAS_IMAGE]
+imprint - text appearing on the pill [SPLIMPRINT]
+inactive - name of an inactive ingredient [SPL_INACTIVE_ING]
+ingredient – name of an active ingredient.  Currently only one ingredient may be searched in each call.  There is currently no spellchecker. INGREDIENTS and [RXSTRING]
+key – security key required for API access
+lower_limit - starting record for paginated results (must be <=201)
+prodcode – FDA 9-digit Product Code in dashed format [PRODUCT_CODE]
+rxcui - RxNorm Concept Unique Identifier (RXCUI) [RXCUI]
+score – numeric value for FDA score value for pill [SPLSCORE]
+shape – FDA SPL code for shape of pill (see definition below) [SPLSHAPE]
+size – numeric value (whole number) for size in mm of pill. Search +/- 2 mm [SPLSIZE]
+
 h2. 4. Parameter definitions
 
 Text in brackets indicate the fields in the Pillbox data schema searched by each parameter.
@@ -82,18 +82,36 @@ h3. color [SPLCOLOR]
 
 FDA form and submission requirements for "color":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071794.htm.
 
+FDA SPL codes for "color":http://www.fda.gov/forindustry/datastandards/structuredproductlabeling/ucm162043.htm.
+BLACK C48323
+BLUE C48333
+BROWN C48332
+GRAY C48324
+GREEN C48329
+ORANGE C48331
+PINK C48328
+PURPLE C48327
+RED C48326
+TURQUOISE C48334
+WHITE C48325
+YELLOW C48330
+
 h3. dea [DEA_SCHEDULE_CODE]
 
 [from "US Department of Justice":http://www.deadiversion.usdoj.gov/schedules/]
 Drugs and other substances that are considered controlled substances under the Controlled Substances Act (CSA) are divided into five schedules.  An updated and complete list of the schedules is published annually in Title 21 Code of Federal Regulations (C.F.R.) §§ 1308.11 through 1308.15.  Substances are placed in their respective schedules based on whether they have a currently accepted medical use in treatment in the United States, their relative abuse potential, and likelihood of causing dependence when abused.  Some examples of the drugs in each schedule are listed below.
 
 FDA form and submission requirements for "DEA schedule":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071816.htm.
-CI	Schedule IC48672
+CI	Schedule I	C48672
 CII	Schedule II	C48675
 CIII	Schedule III	C48676
 CIV	Schedule IV	C48677
 CV	Schedule V	C48679
 not scheduled           NULL
+
+h3. has_image [HAS_IMAGE]
+
+Constrain search results to records which either have (has_image = 1) or do not have (has_image is NULL) pill images. 
 
 h3. lower_limit
 
@@ -131,20 +149,6 @@ SQUARE C48350
 TEAR C48351
 TRAPEZOID C48352
 TRIANGLE C48353
- 
-FDA SPL codes for "color":http://www.fda.gov/forindustry/datastandards/structuredproductlabeling/ucm162043.htm.
-BLACK C48323
-BLUE C48333
-BROWN C48332
-GRAY C48324
-GREEN C48329
-ORANGE C48331
-PINK C48328
-PURPLE C48327
-RED C48326
-TURQUOISE C48334
-WHITE C48325
-YELLOW C48330
  
 h3. size [SPLSIZE]
 FDA form and submission requirements for "size":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071800.htm.
