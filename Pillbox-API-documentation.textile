@@ -12,7 +12,7 @@ All calls require an API key.  Contact "pillbox@mail.nih.gov":mailto:pillbox@mai
 
 h2. WARNING
 
-Pillbox's data is created by combining drug information resources from the Food and Drug Administration and National Library of Medicine at the National Institutes of Health.  This information has been reformatted to make it easier to work with but its content has not been altered or verified by FDA or National Library of Medicine. The information available through this API may not be the labeling on currently distributed products or identical to the labeling that is approved. 
+Pillbox's data is created by combining drug information resources from the Food and Drug Administration (FDA) and National Library of Medicine (NLM) at the National Institutes of Health.  This information has been reformatted to make it easier to work with but has not been verified by FDA or NLM. The information available through this API may not be the labeling on currently distributed products or identical to the labeling that is approved.  NLM makes no warranty that the data is error free. See http://pillbox.nlm.nih.gov/API-documentation.html for further information.
 
 h2. Pill images
 
