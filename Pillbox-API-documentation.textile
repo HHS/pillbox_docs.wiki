@@ -28,9 +28,9 @@ h1. Contents
 
 h3.    "1. Base URL":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#1-base-url
     "2. Example API calls":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#2-example-api-calls
-    "3. Parameters":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#3-parameters
-    "4. Parameter definitions":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#4-parameter-definitions
-    "5. Output":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#5-output-xml
+    "3. Sample output":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#3-sample-output-xml
+    "4. Parameters":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#4-parameters
+    "5. Parameter definitions":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#5-parameter-definitions
     "6. Schema dictionary":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#6-schema-dictionary
     "7. Image URIs":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#7-image-uris
     "8. Known limitations":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#8-known-limitations
@@ -51,7 +51,32 @@ FDA coding for white = C48325
 Search for pill with FDA Product Code 0078-0176
 "http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?prodcode=0078-0176&key=12345":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?prodcode=0078-0176&key=12345
 
-h2. 3. Parameters
+h2. 3. Sample output (XML) 
+
+&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
+&lt;Pills&gt;
+&lt;disclaimer&gt;Most images available via Pillbox are not yet part of the official drug labeling and have not yet been verified by the manufacturer/labeler. Data may be different from that submitted by the labeler. NLM makes no warranty that the data is error free. See http://pillbox.nlm.nih.gov/API-documentation.html for further information.&lt;/disclaimer&gt;
+&lt;pill&gt;
+      &lt;SPL_ID&gt;1845&lt;/SPL_ID&gt;
+      &lt;PRODUCT_CODE&gt;0089-0231&lt;/PRODUCT_CODE&gt;
+      &lt;NDC9&gt;000890231&lt;/NDC9&gt;
+      &lt;SPLCOLOR&gt;C48325&lt;/SPLCOLOR&gt;
+      &lt;SPLIMPRINT&gt;NORGESIC;3M&lt;/SPLIMPRINT&gt;
+      &lt;SPLSHAPE&gt;C48348&lt;/SPLSHAPE&gt;
+     &lt;SPLSIZE&gt;11.00&lt;/SPLSIZE&gt;
+     &lt;SPLSCORE&gt;1&lt;/SPLSCORE&gt;
+     &lt;RXCUI&gt;211468&lt;/RXCUI&gt;
+     &lt;RXTTY&gt;SBD&lt;/RXTTY&gt;
+     &lt;RXSTRING&gt;Aspirin 385 MG / Caffeine 30 MG / Orphenadrine 25 MG Oral Tablet [Norgesic]&lt;/RXSTRING&gt;
+     &lt;INGREDIENTS&gt;Aspirin; Caffeine; Orphenadrine&lt;/INGREDIENTS&gt;
+     &lt;HAS_IMAGE&gt;0&lt;/HAS_IMAGE&gt;
+     &lt;image_id&gt;&lt;/image_id&gt;
+     &lt;SETID&gt;a7fa86b5-2154-4b17-9265-8a5411c88d5d&lt;/SETID&gt;
+&lt;/pill&gt;
+...
+&lt;/Pills&gt;
+
+h2. 4. Parameters
 
 Text in brackets indicates the corresponding field in the Pillbox data schema returned by the API.
 
@@ -78,7 +103,7 @@ RXTTY - RxNorm term type [RXTTY]
 SETID - reference number for a product's drug label, downloadable via "DailyMed":http://dailymed.nlm.nih.gov/dailymed/help.cfm#permalink [SETID]
 SPL_ID - legacy field which will soon be depricated [SPL_ID]
 
-h2. 4. Parameter definitions
+h2. 5. Parameter definitions
 
 Text in brackets indicate the fields in the Pillbox data schema searched by each parameter.
 
@@ -173,34 +198,6 @@ FDA form and submission requirements for "size":http://www.fda.gov/Drugs/Develop
 Description;  A characteristic of an oral solid dosage form of a medicinal product, specifying the longest single dimension of the solid dosage form as a physical quantity in the dimension of length (e.g., 3 mm).
 Example: SPLSIZE for a rectangular shaped tablet is the length and SPLSIZE for a round shaped tablet is the diameter.
 Constraints: The length is always in millimeters and should be rounded to the nearest whole millimeter.
- 
- 
-h2. 5. Output (XML) 
-
-
-
-&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
-&lt;Pills&gt;
-&lt;disclaimer&gt;Most images available via Pillbox are not yet part of the official drug labeling and have not yet been verified by the manufacturer/labeler. Data may be different from that submitted by the labeler. NLM makes no warranty that the data is error free. See http://pillbox.nlm.nih.gov/API-documentation.html for further information.&lt;/disclaimer&gt;
-&lt;pill&gt;
-      &lt;SPL_ID&gt;1845&lt;/SPL_ID&gt;
-      &lt;PRODUCT_CODE&gt;0089-0231&lt;/PRODUCT_CODE&gt;
-      &lt;NDC9&gt;000890231&lt;/NDC9&gt;
-      &lt;SPLCOLOR&gt;C48325&lt;/SPLCOLOR&gt;
-      &lt;SPLIMPRINT&gt;NORGESIC;3M&lt;/SPLIMPRINT&gt;
-      &lt;SPLSHAPE&gt;C48348&lt;/SPLSHAPE&gt;
-     &lt;SPLSIZE&gt;11.00&lt;/SPLSIZE&gt;
-     &lt;SPLSCORE&gt;1&lt;/SPLSCORE&gt;
-     &lt;RXCUI&gt;211468&lt;/RXCUI&gt;
-     &lt;RXTTY&gt;SBD&lt;/RXTTY&gt;
-     &lt;RXSTRING&gt;Aspirin 385 MG / Caffeine 30 MG / Orphenadrine 25 MG Oral Tablet [Norgesic]&lt;/RXSTRING&gt;
-     &lt;INGREDIENTS&gt;Aspirin; Caffeine; Orphenadrine&lt;/INGREDIENTS&gt;
-     &lt;HAS_IMAGE&gt;0&lt;/HAS_IMAGE&gt;
-     &lt;image_id&gt;&lt;/image_id&gt;
-     &lt;SETID&gt;a7fa86b5-2154-4b17-9265-8a5411c88d5d&lt;/SETID&gt;
-&lt;/pill&gt;
-...
-&lt;/Pills&gt;
 
 h2. 6. Schema dictionary
 
