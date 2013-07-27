@@ -53,8 +53,9 @@ Search for pill with FDA Product Code 0078-0176
 
 h2. 3. Parameters
 
-Text in brackets indicate the fields in the Pillbox data schema searched by each parameter.
+Text in brackets indicates the corresponding field in the Pillbox data schema returned by the API.
 
+Input/Output
 author - drug label author [author]
 color – FDA SPL code for color of pill (see definition below) [SPLCOLOR]
 dea - DEA Schedule [DEA_SCHEDULE_CODE]
@@ -69,6 +70,13 @@ rxcui - RxNorm Concept Unique Identifier (RXCUI) [RXCUI]
 score – numeric value for FDA score value for pill [SPLSCORE]
 shape – FDA SPL code for shape of pill (see definition below) [SPLSHAPE]
 size – numeric value (whole number) for size in mm of pill. Search +/- 2 mm [SPLSIZE]
+
+The following fields are returned by the API but are not searchable parameters.
+image_id - identification number of the pill image, if one exists [image_id]
+NDC9 - Product code in 9-digit format [NDC9]
+RXTTY - RxNorm term type [RXTTY]
+SETID - reference number for a product's drug label, downloadable via "DailyMed":http://dailymed.nlm.nih.gov/dailymed/help.cfm#permalink [SETID]
+SPL_ID - legacy field which will soon be depricated [SPL_ID]
 
 h2. 4. Parameter definitions
 
@@ -117,6 +125,14 @@ h3. lower_limit
 
 The API returns a maximum of 200 results, regardless of the total number of results indicates.  lower_limit specifies a starting record for paginated results.  It's value must be greater than or equal to 201.  Developers who want the full data set may download it at [LINK].
 
+h3. RXTTY [RXTTY]
+
+RxNorm term type.
+SBD - Semantic Branded Dose terms use the branding information [NEEDS BETTER DEFINITION]
+SCD - Semantic Clinical Dose terms use the ingredient information [NEEDS BETTER DEFINITION]
+SY - [NEEDS DEFINITION]
+records with no RXTTY are NULL
+
 h3. score [SPLSCORE]
 
 FDA form and submission requirements for "score":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071805.htm. 
@@ -161,9 +177,11 @@ Constraints: The length is always in millimeters and should be rounded to the ne
  
 h2. 5. Output (XML) 
 
+
+
 &lt;?xml version="1.0" encoding="UTF-8" ?&gt;
 &lt;Pills&gt;
-&lt;disclaimer&gt;Pillbox and the data provided by this API are currently under development and are not intended for clinical use.  This data is presented as part of a research and development effort. Images provided are not part of the FDA Structured Product Label and have not been verified by the manufacturer/labeler.&lt;/disclaimer&gt;
+&lt;disclaimer&gt;Most images available via Pillbox are not yet part of the official drug labeling and have not yet been verified by the manufacturer/labeler. Data may be different from that submitted by the labeler. NLM makes no warranty that the data is error free. See http://pillbox.nlm.nih.gov/API-documentation.html for further information.&lt;/disclaimer&gt;
 &lt;pill&gt;
       &lt;SPL_ID&gt;1845&lt;/SPL_ID&gt;
       &lt;PRODUCT_CODE&gt;0089-0231&lt;/PRODUCT_CODE&gt;
@@ -181,22 +199,7 @@ h2. 5. Output (XML)
      &lt;image_id&gt;&lt;/image_id&gt;
      &lt;SETID&gt;a7fa86b5-2154-4b17-9265-8a5411c88d5d&lt;/SETID&gt;
 &lt;/pill&gt;
-&lt;pill&gt; 
-     &lt;SPL_ID&gt;&lt;/SPL_ID&gt; 
-     &lt;PRODUCT_CODE&gt;00182-0444&lt;/PRODUCT_CODE&gt; &lt;NDC9&gt;001820444&lt;/NDC9&gt;
-     &lt;SPLCOLOR&gt;C48325&lt;/SPLCOLOR&gt;
-     &lt;SPLIMPRINT&gt;ASPIRIN44 157&lt;/SPLIMPRINT&gt;
-     &lt;SPLSHAPE&gt;C48348&lt;/SPLSHAPE&gt;
-     &lt;SPLSIZE&gt;11.00&lt;/SPLSIZE&gt; 
-     &lt;SPLSCORE&gt;1&lt;/SPLSCORE&gt;
-     &lt;RXCUI&gt;212033&lt;/RXCUI&gt;
-     &lt;RXTTY&gt;SCD&lt;/RXTTY&gt;
-     &lt;RXSTRING&gt;Aspirin 325 MG Oral Tablet&lt;/RXSTRING&gt;
-     &lt;INGREDIENTS&gt;Aspirin&lt;/INGREDIENTS&gt;
-     &lt;HAS_IMAGE&gt;1&lt;/HAS_IMAGE&gt; 
-     &lt;image_id&gt;000098&lt;/image_id&gt;
-&lt;SETID&gt;&lt;/SETID&gt;
-&lt;/pill&gt;
+...
 &lt;/Pills&gt;
 
 h2. 6. Schema dictionary
