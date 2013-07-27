@@ -44,6 +44,7 @@ h2. 1. Base URL
 h2. 2. Example API calls
 
 Search for round, white pills containing “aspirin” as an ingredient.
+security key = 12345 (inactive key)
 FDA coding for round = C48348
 FDA coding for white = C48325
 "http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?key=12345&shape=C48348&color=C48325&ingredient=aspirin":http://pillbox.nlm.nih.gov/PHP/pillboxAPIService.php?key=12345&shape=C48348&color=C48325&ingredient=aspirin
