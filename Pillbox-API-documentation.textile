@@ -1,4 +1,4 @@
-Content on this page references the National Library of Medicine's Pillbox "API documentation":http://pillbox.nlm.nih.gov/API-documentation.html. It's here on this wiki until there is an official Pillbox repo.
+*Pillbox is a resource of the U.S. National Library of Medicine, part of the National Institutes of Health, U.S. Department of Health and Human Services.  Pillbox is a United States government resource.  This document will be moved to an official Pillbox repo in August 2013.*
  
 h1. Overview
  
@@ -22,7 +22,9 @@ h2. Corrections to data
 
 Physical appearance data (imprint, color, shape, size, score) for records which have an image have been checked against that images.  In cases where the physical characteristics data has been found to be in error, data have been changed to the correct value.  A table of changes made is available at "Pillbox":http://pillbox.nlm.nih.gov/API-documentation.html.
 
+h2. Disclaimer and Terms of Use
 
+Use of this API is subject to the Disclaimer and Terms of Service displayed on the Pillbox "API/Data":http://pillbox.nlm.nih.gov/API-documentation.html page.
  
 h1. Contents
 
