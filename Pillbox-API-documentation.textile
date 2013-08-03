@@ -118,6 +118,8 @@ h3. color [SPLCOLOR]
 
 FDA form and submission requirements for "color":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071794.htm.
 
+An xml file containing the FDA SPL codes and values for color is included in the "FDA Terminology Validation Files":http://www.fda.gov/downloads/ForIndustry/DataStandards/StructuredProductLabeling/UCM321804.zip.
+
 FDA SPL codes for "color":http://www.fda.gov/forindustry/datastandards/structuredproductlabeling/ucm162043.htm.
 BLACK C48323
 BLUE C48333
@@ -138,6 +140,9 @@ h3. dea [DEA_SCHEDULE_CODE]
 Drugs and other substances that are considered controlled substances under the Controlled Substances Act (CSA) are divided into five schedules.  An updated and complete list of the schedules is published annually in Title 21 Code of Federal Regulations (C.F.R.) §§ 1308.11 through 1308.15.  Substances are placed in their respective schedules based on whether they have a currently accepted medical use in treatment in the United States, their relative abuse potential, and likelihood of causing dependence when abused.  Some examples of the drugs in each schedule are listed below.
 
 FDA form and submission requirements for "DEA schedule":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071816.htm.
+
+An xml file containing the FDA SPL codes and values for DEA schedule is included in the "FDA Terminology Validation Files":http://www.fda.gov/downloads/ForIndustry/DataStandards/StructuredProductLabeling/UCM321804.zip.
+
 CI	Schedule I	C48672
 CII	Schedule II	C48675
 CIII	Schedule III	C48676
@@ -172,7 +177,9 @@ Constraints: Whether three parallel score lines create four equal pieces or two 
 
 h3. shape [SPLSHAPE]
 FDA form and submission requirements for "shape":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071802.htm.
- 
+
+An xml file containing the FDA SPL codes and values for shape is included in the "FDA Terminology Validation Files":http://www.fda.gov/downloads/ForIndustry/DataStandards/StructuredProductLabeling/UCM321804.zip.
+
 FDA SPL codes for "shape":http://www.fda.gov/ForIndustry/DataStandards/StructuredProductLabeling/ucm162047.htm. 
 BULLET C48335
 CAPSULE C48336
