@@ -54,9 +54,3 @@ h3. .xml
 pillbox.xml
 trade_dress_change_log.xml
 An xml file containing the FDA SPL codes and values for color, shape, and DEA schedule is included in the "FDA Terminology Validation Files":http://www.fda.gov/downloads/ForIndustry/DataStandards/StructuredProductLabeling/UCM321804.zip.
-
-h2. Schema
-
-h3. pillbox schema
-
-h3. trade_dress_change_log schema
