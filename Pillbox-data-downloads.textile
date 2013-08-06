@@ -40,16 +40,16 @@ h2. Data downloads
 
 Lookup tables which contain the FDA codes for values for color, shape, and DEA schedule are available as part of  the .sql download and in .xml from FDA.
 
-h3. SQL
+h3. .sql (MySQL)
 
 pillbox.sql  A single .sql file containing the master Pillbox data table, trade dress change log, and lookup tables for color, shape, and DEA schedule
 
-h3. CSV
+h3. .tsv (tab-separated values)
 
-pillbox.csv 
-trade_dress_change_log.csv
+pillbox.tsv 
+trade_dress_change_log.tsv
 
-h3. XML
+h3. .xml
 
 pillbox.xml
 trade_dress_change_log.xml
