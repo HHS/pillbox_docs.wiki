@@ -2,7 +2,7 @@
  
 h1. Overview
  
-Pillbox's data contains information about solid oral dosage form medications (pills) such on how they look, their ingredients, and a few other criteria.  This data can be used to identify unknown pills based.  It also answers questions like "What pills contain acetaminophen?" or "What pills contain lactose as an inactive ingredient?" The data contain unique identifiers, such as the "RXCUI":http://www.nlm.nih.gov/research/umls/rxnorm/overview.html and "FDA product code":http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm.
+Pillbox is a database of human prescription, over-the-counter, homeopathic, and veterinary oral solid dosage medications (pills) marketed in the United States of America.  This data set contains information about pills such as how they look, their ingredients, and other criteria.  This data can be used to identify unknown pills based on their physical appearance.  It also answers questions like "What pills contain acetaminophen?" or "What pills contain lactose as an inactive ingredient?" The data contain unique identifiers, such as the "RXCUI":http://www.nlm.nih.gov/research/umls/rxnorm/overview.html and "FDA product code":http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm.
 
 h2. WARNING - READ BEFORE YOU DOWNLOAD
 
