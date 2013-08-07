@@ -6,13 +6,7 @@ Pillbox's data contains information about solid oral dosage form medications (pi
 
 h2. WARNING - READ BEFORE YOU DOWNLOAD
 
-Pillbox's data is created by combining drug information resources from the Food and Drug Administration (FDA) and National Library of Medicine (NLM) at the National Institutes of Health.  This information has been reformatted to make it easier to work with but has not been verified by FDA or NLM. The information available for download may not be the labeling on currently distributed products or identical to the labeling that is approved.  NLM makes no warranty that the data is error free. See http://pillbox.nlm.nih.gov/API-documentation.html for further information.
-
-h2. Pill images
-
-Pillbox currently contains 2,159 pill images.  While all of images provided by Pillbox were created through a National Library of Medicine/Food and Drug Administration partnership, most are not yet part of the FDA Structured Product Labels (drug labels) and have not yet been verified by the manufacturer/labeler.
-
-The images are not yet available for download but will be sometime in August 2013.
+Pillbox's data is created by combining drug information resources from the Food and Drug Administration (FDA) and National Library of Medicine (NLM) at the National Institutes of Health.  This information has been reformatted to make it easier to work with but has not been verified by FDA or NLM. The information available for download may not be the labeling on currently distributed products or identical to the labeling that is approved.  NLM makes no warranty that the data is error free.
 
 h2. Corrections to data
 
@@ -22,7 +16,7 @@ h2. Disclaimer
 
 The pill images and accompanying data available here were obtained from products acquired from a licensed pharmacy or the product manufacturer. Manufacturers may alter the appearance (e.g., shape, color, size, markings) of medications over time.
 
-The same medication may have been issued with a different appearance and/or different accompanying data before or after the date NLM acquired it. NLM would like to hear about any changes in medication appearance or possible errors in accompanying information. Please contact us if you notice any discrepancies in the information provided here.
+The same medication may have been issued with a different appearance and/or different accompanying data before or after the date NLM acquired it. NLM would like to hear about any changes in medication appearance or possible errors in accompanying information. Please contact "pillbox@mail.nih.gov":mailto:pillbox@mail.nih.gov if you notice any discrepancies in the information provided here.
 
 Reference in this Web site to any specific commercial product, process, service, manufacturer, or company does not constitute its endorsement or recommendation by the U.S. government or the U.S. Department of Health and Human Services or any of its agencies.
 
@@ -31,26 +25,29 @@ Neither the U.S. government nor any agency thereof, nor any of their employees, 
 h2. Terms of Use
 
 Use of this data is subject to the Terms of Service displayed on the Pillbox "API/Data":http://pillbox.nlm.nih.gov/API-documentation.html page.
- 
+
+h2. Pill images
+
+Pillbox currently contains 2,159 pill images.  While all of images provided by Pillbox were created through a National Library of Medicine/Food and Drug Administration partnership, most are not yet part of the FDA Structured Product Labels (drug labels) and have not yet been verified by the manufacturer/labeler.
+
+Images are not yet available as a single download but will be sometime in August 2013.
+
 h2. Data downloads
 
 *pillbox_[date]*  Master Pillbox data table.  This is the tables that powers Pillbox.  Currently, this table also includes legacy fields, which are unused.  See pillbox schema.
 
+Download: xml tsv (tab-separated values)
+
 *trade_dress_change_log_[date]*  This table lists every change made in the physical appearance data based on a review of the pill images currently available. See trade_dress_change_log schema.
 
-Lookup tables which contain the FDA codes for values for color, shape, and DEA schedule are available as part of  the .sql download and in .xml from FDA.
+Download: xml tsv (tab-separated values)
 
-h3. .sql (MySQL)
+*Lookup tables* which contain the FDA codes for color, shape, and DEA schedule 
 
-pillbox.sql  A single .sql file containing the master Pillbox data table, trade dress change log, and lookup tables for color, shape, and DEA schedule
+Download: color tsv, shape tsv, DEA schedule tsv
 
-h3. .tsv (tab-separated values)
+xml files containing the FDA codes and values for color, shape, and DEA schedule are included in the "FDA Terminology Validation Files":http://www.fda.gov/downloads/ForIndustry/DataStandards/StructuredProductLabeling/UCM321804.zip download.
 
-pillbox.tsv 
-trade_dress_change_log.tsv
+h3. Download all data as MySQL
 
-h3. .xml
-
-pillbox.xml
-trade_dress_change_log.xml
-An xml file containing the FDA SPL codes and values for color, shape, and DEA schedule is included in the "FDA Terminology Validation Files":http://www.fda.gov/downloads/ForIndustry/DataStandards/StructuredProductLabeling/UCM321804.zip.
+pillbox_[date] is a single .sql file containing the *master Pillbox data table*, *trade dress change log*, and *lookup tables* for color, shape, and DEA schedule
