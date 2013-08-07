@@ -10,7 +10,7 @@ Pillbox's data is created by combining drug information resources from the Food 
 
 h2. Corrections to data
 
-Physical appearance data (imprint, color, shape, size, score) for records which have an image have been checked against that images.  In cases where the physical characteristics data has been found to be in error, data have been changed to the correct value.  A table of changes made is available for download.
+Physical appearance data (imprint, color, shape, size, score) for records which have an image have been checked against that images.  In cases where the physical characteristics data has been found to be in error, data have been changed to the correct value.  A table of changes can be downloaded in the "Support data":https://github.com/lostonroute66/pillbox/wiki/Pillbox-data-downloads#support-data section.
 
 h2. Disclaimer
 
