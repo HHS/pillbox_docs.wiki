@@ -32,7 +32,7 @@ Pillbox currently contains 2,159 pill images.  While all of images provided by P
 
 Images are not yet available as a single download but will be sometime in August 2013.
 
-h2. Data downloads
+h1. Data downloads
 
 *pillbox_[date]*  Master Pillbox data table.  This is the tables that powers Pillbox.  Currently, this table also includes legacy fields, which are unused.  See pillbox schema.
 
