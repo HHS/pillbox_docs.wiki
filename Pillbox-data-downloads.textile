@@ -34,11 +34,11 @@ Images are not yet available as a single download but will be sometime in August
 
 h1. Data downloads
 
-*pillbox_[date]*  Master Pillbox data table.  This is the tables that powers Pillbox.  Currently, this table also includes legacy fields, which are unused.  See pillbox schema.
+*pillbox_[date]*  Master Pillbox data table.  This is the tables that powers Pillbox.  Currently, this table also includes legacy fields, which are unused.  See "pillbox schema":https://github.com/lostonroute66/pillbox/wiki/Pillbox-data-documentation#pillbox-schema for more information.
 
 Download: xml tsv (tab-separated values)
 
-*trade_dress_change_log_[date]*  This table lists every change made in the physical appearance data based on a review of the pill images currently available. See trade_dress_change_log schema.
+*trade_dress_change_log_[date]*  This table lists every change made in the physical appearance data in *pillbox_[date]* based on a review of the pill images currently available. See "trade_dress_change_log schema":https://github.com/lostonroute66/pillbox/wiki/Pillbox-data-documentation#trade_dress_change_log-schema for more information.
 
 Download: xml tsv (tab-separated values)
 
