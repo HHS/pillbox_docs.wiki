@@ -50,4 +50,4 @@ xml files containing the FDA codes and values for color, shape, and DEA schedule
 
 h3. Download all data as MySQL
 
-pillbox_[date] is a single .sql file containing the *master Pillbox data table*, *trade dress change log*, and *lookup tables* for color, shape, and DEA schedule
+*pillbox_full_[date]* is a single .sql file containing the *master Pillbox data table*, *trade dress change log*, and *lookup tables* for color, shape, and DEA schedule
