@@ -1,8 +1,29 @@
-h2. Schema
+h1. Overview
+
+(this section is meant to summarize discussions I've had with developers who are first starting to work with this data and frequently have similar questions)
+
+One of the main goals of Pillbox is to create a search and reference system where any unique pill you can hold in hour hand has one and only one record. This is quite different from how the data is submitted by manufacturers and distributors to the Food and Drug Administration (FDA). And believe or not, Pillbox is still not there yet. Hopefully this overview will make things a little clearer and help you see where we’re going with the project.
+
+WARNING This overview is not meant in any way to supersede the FDA’s "Structured Product Labeling Resources":http://www.fda.gov/ForIndustry/DataStandards/StructuredProductLabeling/default.htm. It is intended to provided a rough overview of how solid oral dosage medication data is organized in Pillbox and to help developers leverage that data.
 
 h3. What actually is a pill?
 
-Labels may contain more than one product, identified in Pillbox by the NDC9.  Products may contain different pills, as in the case of birth control pills.
+The term pill is actually a misnomer.  A more accurate term would be "oral solid dosage medication."  This means Pillbox does not contain suppositories.  Nor does it contain injected, inhaled, or dissolvable medications, and prescription lotions.  For the sake of discussion, it's common to use the word "pill."  There are currently no plans to expand Pillbox beyond oral solid dosage medications, but we hope that through sharing the code and processes that create Pillbox, others will be able to dig deeper into the source data sets and build systems with even more power than Pillbox.
+
+h3. From where and how is Pillbox's data created?
+
+Pillbox data is a combination of two data sources - the FDA's Structured Product Labels (what most of us call the drug labels) and NLM's RxNorm.  It does not contain the full data set from either source.  Rather, we parse data specific to solid oral dosage medications from both and combine them to create Pillbox.
+
+SPL overview
+RxNorm overview
+
+Is there a unique identifier for each pill?
+In Pillbox -SETID, NDC9, Part number
+Labels may contain more than one product, identified in Pillbox by the NDC9. Products may contain different pills, as in the case of birth control pills.
+
+Duplicates, errors (omission and commission)
+
+h1. Schema
 
 h3. pillbox schema
 
@@ -64,7 +85,7 @@ h3. trade_dress_change_log schema
 `image_id` varchar(255) 
 `new_id` varchar(9) 
 
-h3. Color lookup schema
+h3. color lookup schema
 
 `color_number` int(2) 
 `color` varchar(24) 
@@ -76,7 +97,7 @@ h3. DEA schedule lookup
 `DEA_SCHEDULE_CODE` varchar(6) 
 `DEA_schedule` varchar(8) 
 
-h3. Shape lookup schema
+h3. shape lookup schema
 
 `shape_number` int(2) 
 `shape_type` varchar(24) 
