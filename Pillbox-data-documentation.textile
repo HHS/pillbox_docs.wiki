@@ -27,7 +27,7 @@ Duplicates, errors (omission and commission)
 
 h1. Schema
 
-h3. pillbox schema
+h3. pillbox schema (definitions/descriptions will soon be added)
 
 `SETID` varchar(64) Uniquely identifies a group of SPL files (drug labels).
 `author_type` varchar(32) 
