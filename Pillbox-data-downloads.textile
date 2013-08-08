@@ -38,20 +38,28 @@ h3. Master data
 
 *pillbox_[date]*  Master Pillbox data table.  This is the tables that powers Pillbox.  Currently, this table also includes legacy fields, which are unused.  See "pillbox schema":https://github.com/lostonroute66/pillbox/wiki/Pillbox-data-documentation#pillbox-schema for more information.
 
-Download: xml tsv (tab-separated values)
+(tab-separated) pillbox_20130720.tab - MD5 checksum b94fc4bd5fabad43c2c2c1937d22674c
+(xml) pillbox_20130720.xml - MD5 checksum 4a6b93fdf664e520cf172ce086f8b065
 
 h3. Support data
 
 *trade_dress_change_log_[date]*  This table lists every change made in the physical appearance data in *pillbox_[date]* based on a review of the pill images currently available. See "trade_dress_change_log schema":https://github.com/lostonroute66/pillbox/wiki/Pillbox-data-documentation#trade_dress_change_log-schema for more information.
 
-Download: xml tsv (tab-separated values)
+(tab-separated) trade_dress_change_log_20130720.tab - MD5 checksum 5a934afb622febbba20a55c9543ff34d
+(xml) trade_dress_change_log_20130720.xml - MD5 checksum ea1eef53aa4e31c0c7333ab55573dd92
 
 *Lookup tables* which contain the FDA codes for color, shape, and DEA schedule 
 
-Download: color tsv, shape tsv, DEA schedule tsv
+(tab-separated)
+SPL_color_lookup.tab - MD5 checksum 0fb6c979d8d534fae99efa4cead136ae  
+SPL_DEA_lookup.tab - MD5 checksum b65547eca5fbc206063411d994379bd1
+SPL_shape_lookup.tab - MD5 checksum 26ac9ccc4af858e2d1ee221ba46ec04a
 
+(xml)
 xml files containing the FDA codes and values for color, shape, and DEA schedule are included in the "FDA Terminology Validation Files":http://www.fda.gov/downloads/ForIndustry/DataStandards/StructuredProductLabeling/UCM321804.zip download.
 
 h3. Download all data as MySQL
 
 *pillbox_full_[date]* is a single .sql file containing the *master Pillbox data table*, *trade dress change log*, and *lookup tables* for color, shape, and DEA schedule
+
+(sql) 8b8736925348d66f42efa5ad2895eaa0  pillbox_full_20130720.sql
