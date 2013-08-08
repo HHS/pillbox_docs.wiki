@@ -44,7 +44,7 @@ Pillbox's core value proposition
 
 h1. Schema
 
-h3. pillbox schema (definitions/descriptions will soon be added)
+h3. pillbox schema (definitions/descriptions?/SPL XPATHS will soon be added)
 
 `SETID` varchar(64) Uniquely identifies a group of SPL files (drug labels).
 `author_type` varchar(32) 
