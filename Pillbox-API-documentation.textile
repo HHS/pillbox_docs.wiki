@@ -154,6 +154,10 @@ h3. has_image [HAS_IMAGE]
 
 Constrain search results to records which either have (has_image = 1) or do not have (has_image is NULL) pill images. 
 
+h3. imprint [SPLIMPRINT]
+
+Spaces should be formatted as %20
+
 h3. lower_limit
 
 The API returns a maximum of 200 results, regardless of the total number of results indicates.  lower_limit specifies a starting record for paginated results.  It's value must be greater than or equal to 201.  Developers who want the full data set may download it at [LINK].
