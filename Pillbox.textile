@@ -47,6 +47,8 @@ Labels may contain more than one product, identified in Pillbox by the NDC9. Pro
 -lack of normalization, controlled vocabularies
 -standardized vocabularies for inactive ingredients
 
+-Data analytics report (separate wiki?)
+
 h3. Images
 
 This overview is not meant in any way to supersede the FDA’s "Structured Product Labeling Resources":http://www.fda.gov/ForIndustry/DataStandards/StructuredProductLabeling/default.htm. It is intended to provided a rough overview of how solid oral dosage medication data is organized in Pillbox and to help developers leverage that data.
