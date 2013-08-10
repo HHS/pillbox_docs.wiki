@@ -8,7 +8,7 @@ This report is not intended to definitively confirm the presence of an error in 
 
 Pillbox’s data is derived from the Structured Product Labeling, obtained via NLM’s DailyMed and NLM’s RxNorm, a normalized naming system for generic and branded drugs.
 
-h2.  Data changes and transparency
+h3.  Data changes and transparency
 
 Because changes are now being made to the data based on comparison of pill images to the physical characteristics data, every effort is being made to be as transparent as possible about this process.  This includes making a table of all changes made to data available for download, web pages which list every change made along with the image used for comparison, and this document which defines the scope and methodology used to make these changes.
 
@@ -16,19 +16,33 @@ The scope of these changes is not intended to be complete.  In situations where 
 
 Data changes in Pillbox do not affect the master data derived from the drug labels, available via DailyMed.
 
-h2. Identification of data errors and discrepancies
+h3. Identification of data errors and discrepancies
 
 Errors or discrepancies in Pillbox's data can be identified either visually (comparing pill images to data) or algorithmically (querying data based on logical assumptions about the data).
 
 To the best of the Pillbox team's knowledge, no federal agency reviews the physical characteristics data for pills.  It is our hope that Pillbox (and the pill images produced through the project) will be a catalyst for the development of manual or automated validation systems for these data and improvement in the overall accuracy of these data.
 
-h2. Re-labeling and re-distribution
+h3. Three unique problems
+
+h4. Re-labeling and re-distribution
 
 A unique type of discrepancy can occur when a pill is marketed by more than one company.  Company A may manufacture and market a drug.  They may also allow other companies to distribute and market that same drug.  Each company must submit a separate drug label and that same pill will have a different National Drug Code (NDC) in that label.  Some distribution chains may be quite large.  The small, brown, 200 mg ibuprofen, that has an imprint of "I2" for example, is distributed under almost 80 different NDCs and labels.
 
 An upcoming data release of Pillbox will group pills by physical characteristics, ingredients and strength, and other criteria so that each unique pill has only one record.  In practice there may not be possible as some label authors have changed one or more of the physical characteristics or other data from the source label.
 
 The benefits of organizing pills by original manufactured products extend beyond simplifying identification and improving user experience.  If an issue, such as contamination, should ever be occur with a medication, identifying all distribution points for that medication is critical for public safety.  Developers should have easy access to that information.
+
+h4. Manufacturers changing the appearance of a pill
+
+FDA guidance requires (citation needed) that if the physical characteristics of a pill change, then that product requires a new NDC.  The most common change made to a pill is the imprint.  When a manufacturer changes the physical characteristics of a pill and does not apply for a new NDC, it creates a conflict in presenting the data, especially if there is an image for the pill.
+
+For example, Company A has a pill with an imprint "123 10".  They then change the imprint to "A 10".  For a certain time, both pills will be available.  If the imprint in the image differs from the data, it may be difficult to determine if the imprint data is 1) incorrect or 2) the imprint has changed but the original NDC was kept.  Also, if both pills are present in the market, there should be two separate records as users could be trying to identify either pill.
+
+h4. Identifying pills that are no longer marketed
+
+Pillbox was not designed to be an archival resource.  It was intended to reflect the current information available via its sources.  The data process which creates Pillbox takes current data from DailyMed and RxNorm and parses individual products (pills).  Cases exist however where a user is trying to identify an older medication, stored for years in a medicine cabinet.  In disaster response situations, medications which are past the expiration date may be used if certain criteria are met and tests show the medications have retained their potency.
+
+This issue will also be addressed by the upcoming data release will pills will be grouped by physical characteristics.  It has yet to be determined how far back in time to go, looking for unique pills.  Also, without images it will be difficult to verify the accuracy of the physical characteristics used to group the pills.  This will results is a greater number of groups, with some groups being created based on inaccurate data.  Groupings based on accurate data will be unaffected.
 
 h3. Visual
 
@@ -40,7 +54,19 @@ h4. Imprint
 
 Before continuing, you should read the FDA form and submission requirements for "imprint":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071810.htm.
 
-Imprint is perhaps the single best identifier for a pill.  
+Imprint is perhaps the single best identifier for a pill.  While relatively few errors of commission (typographic errors) have been found in the data based on a comparison to available pill images, a number of other factors are present.
+
+* Company or drug names are sometimes omitted from the imprint data.  The likely cause is the person who entered the value for imprint assumed the imprint should only be the coded numbers and letters.
+* Some manufacturers change the imprint on the pill without getting a new NDC for that product.  Usually this is the addition or removal of a sequence of letters or numbers or the company's name.  
+  2. some imprint changes are just formatting that make search results more consistent but using more consistent formatting of imprints. we believe more consistent with guidance
+  3. how do we know if our pill or the data is newer
+
+    1. should have a new label/NDC
+    2. since guidance states (WHERE?) we use the image
+    3. have system coming to highlight and resolve differences
+
+fuzzy logic
+
 
 h4. Color
 
