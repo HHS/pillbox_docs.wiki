@@ -44,7 +44,7 @@ Pillbox was not designed to be an archival resource.  It was intended to reflect
 
 This issue will also be addressed by the upcoming data release will pills will be grouped by physical characteristics.  It has yet to be determined how far back in time to go, looking for unique pills.  Also, without images it will be difficult to verify the accuracy of the physical characteristics used to group the pills.  This will results is a greater number of groups, with some groups being created based on inaccurate data.  Groupings based on accurate data will be unaffected.
 
-h3. Visual
+h3. Visually identifying data issues
 
 FDA publishes guidance for coding the physical characteristics (imprint, color, shape, size, score) of pills.  Based on a review of the 2,159 images available via Pillbox as of July 2013, changes were made to the physical characteristics data of approximately 17% (359) of records for which there was an image.
 
@@ -102,12 +102,60 @@ h4. Shape
 
 Before continuing, you should read the FDA form and submission requirements for "shape":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071802.htm.
 
-Additionally, interpretation of guidance for criteria such as shape have specific nuances that may not be obvious.
+The guidance for shape have two specific nuances that may not be obvious.  First, when dealing with multi-sided shapes, such as pentagons (5-sided) or hexagons (6-sided), the sides do not need to be equal in length.  Also, sides do no need to be straight.  Thus a 
+
+Issues encountered:
+* Shapes listed as freeform that are actually multi-sided shapes
+* Capsules (two-part capsules) listed as oval.
+* Oval tablets listed as capsule.  Even if the medication name includes the word "capsule" if it is not a two-part capsules and banded two-part capsule it should be listed as oval.
 
 h4. Size
 
 Before continuing, you should read the FDA form and submission requirements for "size":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071800.htm.
 
+Without having a pill to measure it is difficult to identify inaccuracies in the size values.  The NLM Pillbox SPLIMAGE pill image specification includes a ruler in the image.  Some size values however are present.
+
+Issues encountered:
+* Pills which size value differs from the ruler present in the image.
+
+Additional rules:
+* If the size as measured in an SPLIMAGE spec image varies by more than 2 mm from the size value provided, it is changed to match the value as measured in the image.
+
 h4. Score
 
 Before continuing, you should read the FDA form and submission requirements for "score":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071805.htm. 
+
+Issues encountered:
+* Incorrect score values entered
+* Pills with different score values on either side
+* Though the guidance states score refers to the pill being broken into "equal sized pieces" there exists a pill that is scored to be broken into unequal sized pieces (different dosages)
+* Some score lines are faint or only present near the edges of the pill (not a continuous line across the pill)
+
+Additional rules:
+* When a pill is scored differently on either side (one side can be divided into two pieces, the other side can be divided into three pieces), the higher score value is entered.  This is consistent with the one known example.
+
+h3. Algorithmically identifying data issues
+
+Logical assumptions about the data and relationships between data can identify potential issues.  These issues are not addressed in Pillbox's data unless there is an image present.
+
+h4. NULL values
+
+On occasion, certain values in the data are NULL.  
+
+h4. Capsules with score = 1
+
+h4. Size outliers
+
+* Pills with extremely large (30+ mm) or small (0 or 1 mm) size values
+
+h4. Size with a decimal point
+
+h4. Pills listed a REMAINDER
+
+h4. Duplicate records
+
+h3. Other techniques for identifying issues in the data
+
+h4. Comparison of records believed to be redistributed products
+
+h4. Faceting via OpenRefine
