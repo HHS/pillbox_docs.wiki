@@ -158,6 +158,8 @@ h3. imprint [SPLIMPRINT]
 
 Spaces should be formatted as %20
 
+FDA form and submission requirements for "imprint":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071810.htm.
+
 h3. lower_limit
 
 The API returns a maximum of 200 results, regardless of the total number of results indicates.  lower_limit specifies a starting record for paginated results.  It's value must be greater than or equal to 201.  Developers who want the full data set may download it at [LINK].
