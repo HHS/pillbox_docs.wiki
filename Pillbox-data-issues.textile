@@ -1,0 +1,23 @@
+h3. Overview
+
+Many developers new to working with medication-related data are unaware of potential errors and discrepancies within the data.  This document provides an overview of many issues present in the Pillbox data set.  It is intended as an educational resource to 1) help developers better understand the data, and 2) illustrate the scope and limitations of working with this data, which is critical when creating applications that identify unknown medication or provide information to clinicians, patients, and others.
+
+It is also intended to be a starting point for discussion and further exploration of this data with the goal of improving downstream utilization by a growing community of innovative individuals and groups seeking to solve challenges related to not only medication identification and reference, but across health care.
+
+This report is not intended to definitively confirm the presence of an error in Structured Product Labeling data supplied by a submitting firm.  Rather, it highlights potential errors, discrepancies, and data of interest based on analysis of data outlying expected parameters.  It is not intended to be comprehensive.
+
+Pillbox’s data is derived from the Structured Product Labeling, obtained via NLM’s DailyMed and NLM’s RxNorm, a normalized naming system for generic and branded drugs.
+
+h2. Identification of data errors and discrepancies
+
+Errors or discrepancies in Pillbox's data can be identified either visually (comparing pill images to data) or algorithmically (querying data based on logical assumptions about the data).
+
+h3. Visual
+
+As Pillbox increases the number of standardized, high quality images available, those images are compared to data for each product to ensure physical characteristics (imprint, color, shape, size, score) data match the images.  While many of these errors can be easily identified (a round pill listed as square), some criteria, such as color, are more subjective.
+
+h4. Color
+
+Existing guidance does allow for precise, mathematical assigning of colors.  As such, similarly colored pills may be listed as a variety of similar color, such as red, orange, or brown.  Additionally, interpretation of guidance for criteria such as shape have specific nuances that may not be obvious.
+
+Some 
