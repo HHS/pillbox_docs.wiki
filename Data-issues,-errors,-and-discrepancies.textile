@@ -22,6 +22,14 @@ Errors or discrepancies in Pillbox's data can be identified either visually (com
 
 To the best of the Pillbox team's knowledge, no federal agency reviews the physical characteristics data for pills.  It is our hope that Pillbox (and the pill images produced through the project) will be a catalyst for the development of manual or automated validation systems for these data and improvement in the overall accuracy of these data.
 
+h2. Re-labeling and re-distribution
+
+A unique type of discrepancy can occur when a pill is marketed by more than one company.  Company A may manufacture and market a drug.  They may also allow other companies to distribute and market that same drug.  Each company must submit a separate drug label and that same pill will have a different National Drug Code (NDC) in that label.  Some distribution chains may be quite large.  The small, brown, 200 mg ibuprofen, that has an imprint of "I2" for example, is distributed under almost 80 different NDCs and labels.
+
+An upcoming data release of Pillbox will group pills by physical characteristics, ingredients and strength, and other criteria so that each unique pill has only one record.  In practice there may not be possible as some label authors have changed one or more of the physical characteristics or other data from the source label.
+
+The benefits of organizing pills by original manufactured products extend beyond simplifying identification and improving user experience.  If an issue, such as contamination, should ever be occur with a medication, identifying all distribution points for that medication is critical for public safety.  Developers should have easy access to that information.
+
 h3. Visual
 
 FDA publishes guidance for coding the physical characteristics (imprint, color, shape, size, score) of pills.  Based on a review of the 2,159 images available via Pillbox as of July 2013, changes were made to the physical characteristics data of approximately 17% (359) of records for which there was an image.
@@ -38,20 +46,18 @@ h4. Color
 
 Before continuing, you should read the FDA form and submission requirements for "color":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071794.htm.
 
-Color is the most subjective of the physical characteristics, however it is one of the most likely to be used by an individual describing a pill.  Existing guidance specifies RGB values for each of the 12 colors.  Color perception varies greatly among individuals and is subject to ambient lighting conditions (indoor fluorescent and incandescent light sources, sunlight, reflected light, etc.).  
+Color is the most subjective of the physical characteristics, however it is one of the most likely to be used by an individual describing a pill.  Existing guidance specifies RGB values for each of the 12 colors.  Color perception varies greatly among individuals and is subject to ambient lighting conditions (indoor fluorescent and incandescent light sources, sunlight, reflected light, etc.).  As such, similarly colored pills may be listed as a variety of similar colors, such as red/orange/brown or blue/turquoise/green.
 
-As such, similarly colored pills may be listed as a variety of similar colors, such as red/orange/brown or blue/turquoise/green.
+In an upcoming data release, colors will be added to enhance user experience.  The priority is to not change the value supplied by the drug label author.
 
-  2. 2 colors used to describe a mix, changed to single color per guidance
-  3. color should only be one in monograph, but industry practice is to use for two colors
-  4. predominant color first, when two
-  5. removed double color per monograph
-  6. tagged beige as brown
-  7. leave as many author colors as possible. review color groups later (see below)
+The NLM Pillbox SPLIMAGE pill image specification creates images under standardized lighting conditions.  It is hoped that these images will lead to development of an automated system to accurately define the predominant color of a pill and create a pallet of colors that is representative of the colors present.
 
-  8. many ambiguous images, especially color/shades (yellow, brown, white, etc) remain
+The following rules were applied to our review of the color data for records for which there is an images.
 
-  9. our color should be grouped. will be doing further work on color (mention now?)
+* When a color value was found to be clearly different from the predominant color present in the pill image, the color value was changed to that predominant color.  It should be noted that the new color is subject to the subjectivity described previously.
+* Though the guidance specifies that there should be only one value present for color, it is common to see two colors listed.  This has benefits in terms of 1) listing colors for pills which have more than one distinct color (a capsule with a pink cap and white base), and 2) using two color values to approximate a color (red/brown)
+* When more than one color is listed, the predominant color is listed first, when possible.
+* Double color listings (ex: white/white) were change to a single value of that color.
 
 h4. Shape
 
