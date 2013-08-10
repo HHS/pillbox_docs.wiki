@@ -50,21 +50,21 @@ FDA publishes guidance for coding the physical characteristics (imprint, color, 
 
 As Pillbox increases the number of standardized, high quality images available, those images will be compared to data for each product to ensure physical characteristics (imprint, color, shape, size, score) data match the images.  While many of these errors are more easily identified than others (a round pill listed as square), some criteria are more subjective or nuanced.
 
+Where data is modified, the goals are to improve search results without introducing ambiguity and to accurately represent the text that appears on a pill.  All changes made to the data are listed in the trade_dress_change_log table.
+
 h4. Imprint
 
 Before continuing, you should read the FDA form and submission requirements for "imprint":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071810.htm.
 
 Imprint is perhaps the single best identifier for a pill and presents challenges when developing search logic.  While relatively few errors of commission (typographic errors) have been found in the data based on a comparison to available pill images, a number of other factors are present.
 
+Issues encountered:
 * Company or drug names are sometimes omitted from the imprint data.
 * Descriptive text is included in the imprint value (ex: "A;10;company logo")
 * Some manufacturers change the imprint on the pill without getting a new NDC for that product.  Usually this is the addition or removal of a sequence of letters or numbers or the company's name.  See "Manufacturers changing the appearance of a pill" for more information.
 * Some imprints are formatted inconsistently in a way that may affect search results
 
-h5. Additional rules
-
-The goals are to improve search results without introducing ambiguity and to accurately represent the text that appears on a pill.
-
+Additional rules:
 * Trailing semi-colons in the data are removed (ex: "A;10;" changed to "A;10")
 * Dashes, if present, are included in the imprint and not replaced with spaces or semi-colons
 * Decimal points are entered as part of the imprint value
