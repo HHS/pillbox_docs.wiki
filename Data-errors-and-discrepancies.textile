@@ -12,11 +12,15 @@ h2.  Data changes and transparency
 
 Because changes are now being made to the data based on comparison of pill images to the physical characteristics data, every effort is being made to be as transparent as possible about this process.  This includes making a table of all changes made to data available for download, web pages which list every change made along with the image used for comparison, and this document which defines the scope and methodology used to make these changes.
 
-The scope of these changes is not intended to be complete.  In situations where ambiguity exists the original data is not modified.
+The scope of these changes is not intended to be complete.  In situations where ambiguity exists the original data is not modified.  For records where there is no image available, it is not possible to verify the physical characteristics data.
+
+Data changes in Pillbox do not affect the master data derived from the drug labels, available via DailyMed.
 
 h2. Identification of data errors and discrepancies
 
 Errors or discrepancies in Pillbox's data can be identified either visually (comparing pill images to data) or algorithmically (querying data based on logical assumptions about the data).
+
+To the best of the Pillbox team's knowledge, no federal agency reviews the physical characteristics data for pills.  It is our hope that Pillbox (and the pill images produced through the project) will be a catalyst for the development of manual or automated validation systems for these data and improvement in the overall accuracy of these data.
 
 h3. Visual
 
@@ -26,22 +30,39 @@ As Pillbox increases the number of standardized, high quality images available, 
 
 h4. Imprint
 
-FDA form and submission requirements for "imprint":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071810.htm.
+Before continuing, you should read the FDA form and submission requirements for "imprint":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071810.htm.
+
+Imprint is perhaps the single best identifier for a pill.  
 
 h4. Color
 
-Existing guidance specifies RGB values for each of the 12 colors.  As such, similarly colored pills may be listed as a variety of similar color, such as red, orange, or brown.  Additionally, interpretation of guidance for criteria such as shape have specific nuances that may not be obvious.
+Before continuing, you should read the FDA form and submission requirements for "color":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071794.htm.
 
-FDA form and submission requirements for "color":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071794.htm.
+Color is the most subjective of the physical characteristics, however it is one of the most likely to be used by an individual describing a pill.  Existing guidance specifies RGB values for each of the 12 colors.  Color perception varies greatly among individuals and is subject to ambient lighting conditions (indoor fluorescent and incandescent light sources, sunlight, reflected light, etc.).  
+
+As such, similarly colored pills may be listed as a variety of similar colors, such as red/orange/brown or blue/turquoise/green.
+
+  2. 2 colors used to describe a mix, changed to single color per guidance
+  3. color should only be one in monograph, but industry practice is to use for two colors
+  4. predominant color first, when two
+  5. removed double color per monograph
+  6. tagged beige as brown
+  7. leave as many author colors as possible. review color groups later (see below)
+
+  8. many ambiguous images, especially color/shades (yellow, brown, white, etc) remain
+
+  9. our color should be grouped. will be doing further work on color (mention now?)
 
 h4. Shape
 
-FDA form and submission requirements for "shape":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071802.htm.
+Before continuing, you should read the FDA form and submission requirements for "shape":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071802.htm.
+
+Additionally, interpretation of guidance for criteria such as shape have specific nuances that may not be obvious.
 
 h4. Size
 
-FDA form and submission requirements for "size":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071800.htm.
+Before continuing, you should read the FDA form and submission requirements for "size":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071800.htm.
 
 h4. Score
 
-FDA form and submission requirements for "score":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071805.htm. 
+Before continuing, you should read the FDA form and submission requirements for "score":http://www.fda.gov/Drugs/DevelopmentApprovalProcess/FormsSubmissionRequirements/ElectronicSubmissions/DataStandardsManualmonographs/ucm071805.htm. 
