@@ -61,19 +61,16 @@ Imprint is perhaps the single best identifier for a pill and presents challenges
 Issues encountered:
 * Company or drug names are sometimes omitted from the imprint data.
 * Descriptive text is included in the imprint value (ex: "A;10;company logo")
-* Some manufacturers change the imprint on the pill without getting a new NDC for that product.  Usually this is the addition or removal of a sequence of letters or numbers or the company's name.  See "Manufacturers changing the appearance of a pill" for more information.
-* Some imprints are formatted inconsistently in a way that may affect search results
+* Imprint has been changed by the manufacturer
+* Some imprint values are formatted inconsistently in a way that may affect search results
 
 Additional rules:
 * Trailing semi-colons in the data are removed (ex: "A;10;" changed to "A;10")
-* Dashes, if present, are included in the imprint and not replaced with spaces or semi-colons
-* Decimal points are entered as part of the imprint value
-* Capitalization is accurately represented in the data (search is not case sensitive)
+* Dashes, decimal points, slashes and spaces are replaced with semi-colons
 * Stylized single letters (which often appear on pills) are entered as part of the imprint value
 * Text that appears on separate line or is separated by a score line is separated in the imprint value by semi-colons
 * If text is repeated on an pill (ex: a scored pill with the number 10 on both sides or a pill with the letter A appearing multiple times around the edge of a pill) it is entered as separate text.  This will increase the likelihood of an exact match while not interfering with search strings that only include one iteration of repeated text and errs on the side of an accurate representation of the look of the pill.
 * Text the crosses itself (ex: BAYER written vertically and horizontally, crossing at the Y) is entered as separate values, separated by a semi-colon.
-* If there exists a space between characters/number that is larger than the prevalent spacing present elsewhere on the pill' imprint, text is separated by a semi-colon.
 
 One additional area of concern related to imprint values are characters which look similar.  Text on a pill is often small and the various imprinting processes may render text that is difficult to read.  Users may not be able to accurately identify a character in situations like these.
 
