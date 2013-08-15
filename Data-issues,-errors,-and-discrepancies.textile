@@ -157,6 +157,8 @@ h4. Duplicate records
 
 h3. Other techniques for identifying issues in the data
 
+h4. Data which is not normalized (inactive ingredients, author)
+
 h4. Comparison of records believed to be redistributed products
 
 h4. Faceting via OpenRefine
