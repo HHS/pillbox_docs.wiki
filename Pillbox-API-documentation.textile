@@ -221,29 +221,21 @@ h2. 6. Schema dictionary
  
 h2. 7. Image URIs
 
-Images are available in four sizes and are not returned with output. Use a separate call for images.
+Images are available in two formats (small/large) and are not returned with output. Use a separate call with <image_id> for images.
 
-Pillbox currently contains images in two formats.  Images with black backgrounds were created by NLM prior to the development of the NLM "SPLIMAGE specification":http://dailymed.nlm.nih.gov/dailymed/splimagesspec.cfm. Images with gray backgrounds and rulers conform to the SPLIMAGE specification.
- 
-See "Planned API/data upgrades":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation#9-planned-apidata-upgrades for upcoming changes.
+Full image library downloads will soon be available.
 
-super_small – 91 x 65 (this image size is .png)
-"http://pillbox.nlm.nih.gov/assets/super_small/&lt;image_id&gt;ss.png":http://pillbox.nlm.nih.gov/assets/super_small/%3Cimage_id%3Ess.png
+Pillbox currently contains images from three sources.  1 - Images with black backgrounds created by NLM prior to the development of the NLM "SPLIMAGE specification":http://dailymed.nlm.nih.gov/dailymed/splimagesspec.cfm. 2 - Images with gray backgrounds and rulers conform to the SPLIMAGE specification.  3 - Images with gray backgrounds and no ruler are from the Department of Veterans Affairs (VA), Medication Image Library program (there are also several black background images from this image set).
  
-small – 161 x 115
-"http://pillbox.nlm.nih.gov/assets/small/&lt;image_id&gt;sm.jpg":http://pillbox.nlm.nih.gov/assets/small/%3cimage_id%3esm.jpg
+small – 160 x 120
+"http://pillbox.nlm.nih.gov/assets/small/&lt;image_id&gt;sm.jpg":http://pillbox.nlm.nih.gov/assets/small/%3cimage_id%3e.jpg
  
-medium – 448 x 320
-"http://pillbox.nlm.nih.gov/assets/medium/&lt;image_id&gt;md.jpg":http://pillbox.nlm.nih.gov/assets/medium/%3cimage_id%3emd.jpg
- 
-large – 1024x768
+large – 1024x768 for NLM images, 640x480 for VA images
 "http://pillbox.nlm.nih.gov/assets/large/&lt;image_id&gt;lg.jpg":http://pillbox.nlm.nih.gov/assets/large/%3cimage_id%3elg.jpg
  
 Examples:
-"http://pillbox.nlm.nih.gov/assets/super_small/000551ss.png":http://pillbox.nlm.nih.gov/assets/super_small/000551ss.png
-"http://pillbox.nlm.nih.gov/assets/small/000551sm.jpg":http://pillbox.nlm.nih.gov/assets/small/000551sm.jpg
-"http://pillbox.nlm.nih.gov/assets/medium/000551md.jpg":http://pillbox.nlm.nih.gov/assets/medium/000551md.jpg
-"http://pillbox.nlm.nih.gov/assets/large/000551lg.jpg":http://pillbox.nlm.nih.gov/assets/large/000551lg.jpg
+"http://pillbox.nlm.nih.gov/assets/small/000551sm.jpg":http://pillbox.nlm.nih.gov/assets/small/000551.jpg
+"http://pillbox.nlm.nih.gov/assets/large/000551lg.jpg":http://pillbox.nlm.nih.gov/assets/large/000551.jpg
  
 h2. 8. Known limitations
 
@@ -252,11 +244,5 @@ Images are currently available for only ~2100 of the 12,000 unique products in P
 h2. 9. Planned API/data updates and changes
 
 Pillbox will soon add a unique product database, where pills will be grouped by their physical appearance and ingredients.  For example, when you search for a round, brown, ibuprofen, that is marked "I2" there will be only match, as opposed to the 40+ matches currently.  A link will connect that record to all Pillbox records and drug labels for that particular product.
-
-Image files will eventually be available only in full-size (large - 1024x768) and thumbnail (dimensions TBD) sizes having a 4:3 aspect ratio.
-
-Filenames will have no suffix for large files.  Small files will have a .sm.jpg extension.
-
-The path for all images will be http://pillbox.nlm.nih.gov/assets/
 
 Full image set downloads will soon be available.
