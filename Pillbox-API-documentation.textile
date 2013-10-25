@@ -221,21 +221,24 @@ h2. 6. Schema dictionary
  
 h2. 7. Image URIs
 
-Images are available in two formats (small/large) and are not returned with output. Use a separate call with <image_id> for images.
+Images are available in two formats (small/large) and are not returned with output. Use a separate call with %3cimage_id%3e for images.
 
 Full image library downloads will soon be available.
 
-Pillbox currently contains images from three sources.  1 - Images with black backgrounds created by NLM prior to the development of the NLM "SPLIMAGE specification":http://dailymed.nlm.nih.gov/dailymed/splimagesspec.cfm. 2 - Images with gray backgrounds and rulers conform to the SPLIMAGE specification.  3 - Images with gray backgrounds and no ruler are from the Department of Veterans Affairs (VA), Medication Image Library program (there are also several black background images from this image set).
+Pillbox currently contains images from three sources.
+1 - Images with black backgrounds created by NLM prior to the development of the NLM SPLIMAGE specification.
+2 - Images with gray backgrounds and rulers conform to the "SPLIMAGE specification":http://dailymed.nlm.nih.gov/dailymed/splimagesspec.cfm.
+3 - Images with gray backgrounds and no ruler are from the Department of Veterans Affairs (VA), Medication Image Library (there are also several black background images from this image set).
  
 small – 160 x 120
-"http://pillbox.nlm.nih.gov/assets/small/&lt;image_id&gt;sm.jpg":http://pillbox.nlm.nih.gov/assets/small/%3cimage_id%3e.jpg
+http://pillbox.nlm.nih.gov/assets/small/&lt;image_id&gt;.jpg
  
 large – 1024x768 for NLM images, 640x480 for VA images
-"http://pillbox.nlm.nih.gov/assets/large/&lt;image_id&gt;lg.jpg":http://pillbox.nlm.nih.gov/assets/large/%3cimage_id%3elg.jpg
- 
+http://pillbox.nlm.nih.gov/assets/large/&lt;image_id&gt;.jpg
+
 Examples:
-"http://pillbox.nlm.nih.gov/assets/small/000551sm.jpg":http://pillbox.nlm.nih.gov/assets/small/000551.jpg
-"http://pillbox.nlm.nih.gov/assets/large/000551lg.jpg":http://pillbox.nlm.nih.gov/assets/large/000551.jpg
+"http://pillbox.nlm.nih.gov/assets/small/540920173.jpg":http://pillbox.nlm.nih.gov/assets/small/540920173.jpg
+"http://pillbox.nlm.nih.gov/assets/large/540920173.jpg":http://pillbox.nlm.nih.gov/assets/large/540920173.jpg
  
 h2. 8. Known limitations
 
