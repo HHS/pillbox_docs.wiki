@@ -221,6 +221,8 @@ h2. 6. Schema dictionary
  
 h2. 7. Image URIs
 
+Images are currently available for only ~5,200 of the 12,000 unique products in Pillbox.  Because many medications are relabeled and/or redistributed, which requires a separate drug label, the total number of records in Pillbox is ~30,000.
+
 Images are available in two formats (small/large) and are not returned with output. Use a separate call with %3cimage_id%3e for images.
 
 Full image library downloads will soon be available.
@@ -242,7 +244,7 @@ Examples:
  
 h2. 8. Known limitations
 
-Images are currently available for only ~2100 of the 12,000 unique products in Pillbox.  Because many medications are relabeled and/or redistributed, which requires a separate drug label, the total number of records in Pillbox is ~30,000.
+
 
 h2. 9. Planned API/data updates and changes
 
