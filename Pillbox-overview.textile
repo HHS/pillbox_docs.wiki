@@ -1,4 +1,4 @@
-Pillbox is a resource of the U.S. National Library of Medicine, part of the National Institutes of Health, U.S. Department of Health and Human Services. Pillbox is a United States government resource. This document will be moved to an official Pillbox repo in August 2013.
+Pillbox is a resource of the U.S. National Library of Medicine, part of the National Institutes of Health, U.S. Department of Health and Human Services. Pillbox is a United States government resource. This document will be moved to an official Pillbox repo in February 2014.
 
 "API documentation":https://github.com/lostonroute66/pillbox/wiki/Pillbox-API-documentation
 "Data documentation":https://github.com/lostonroute66/pillbox/wiki/Pillbox-data-documentation
