@@ -74,3 +74,20 @@ http://oncchallenges.ideascale.com/a/pages/medication-management-code-a-thon﻿
 
 ONC Innovation Engagement Google Hangout: Pillbox 2014-10-07
 https://plus.google.com/events/ce9jgn3qt5p8djudq0eekreja1k
+
+
+Health Datapalooza 2015.05.31 - 2014.06.03
+http://healthdatapalooza.org
+
+**Health data organizations**
+
+Health Data Consortium
+http://www.healthdataconsortium.org
+
+**HHS Innovation programs**
+
+IdeaLab
+http://www.hhs.gov/idealab/
+
+HHS Ignite
+http://www.hhs.gov/idealab/what-we-do/hhs-ignite/
