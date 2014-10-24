@@ -33,12 +33,12 @@ Pillbox populates RXCUI, RXTTY, RXSTRING via RxNav REST API
 * http://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm
 
 # FDA National Drug Code directory
-http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm
-http://www.fda.gov/downloads/Drugs/DevelopmentApprovalProcess/UCM070838.zip
+* http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm
+* http://www.fda.gov/downloads/Drugs/DevelopmentApprovalProcess/UCM070838.zip
 
 # Pharmacogenomics
-http://www.fda.gov/drugs/scienceresearch/researchareas/pharmacogenetics/ucm083378.htm
-https://www.pharmgkb.org/search/knownPairs.action
+* http://www.fda.gov/drugs/scienceresearch/researchareas/pharmacogenetics/ucm083378.htm
+* https://www.pharmgkb.org/search/knownPairs.action
 
 # Other awesome stuff
 * https://github.com/HHS/pillbox_docs/wiki/Developer-resources
