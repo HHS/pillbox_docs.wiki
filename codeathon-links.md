@@ -25,6 +25,7 @@ Pillbox populates RXCUI, RXTTY, RXSTRING via RxNav REST API
 * http://rxnav.nlm.nih.gov/index.html
 * http://rxnav.nlm.nih.gov/RxNormAPIREST.html
 * http://rxnav.nlm.nih.gov/InteractionAPIs.html#
+* http://www.drugbank.ca
 
 # FDA National Drug Code directory
 http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm
