@@ -32,6 +32,9 @@ Pillbox populates RXCUI, RXTTY, RXSTRING via RxNav REST API
 * http://dailymed.nlm.nih.gov/dailymed/index.cfm?
 * http://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm
 
+#OpenFDA
+* https://open.fda.gov
+
 # FDA National Drug Code directory
 * http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm
 * http://www.fda.gov/downloads/Drugs/DevelopmentApprovalProcess/UCM070838.zip
