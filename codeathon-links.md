@@ -38,6 +38,7 @@ Pillbox populates RXCUI, RXTTY, RXSTRING via RxNav REST API
 # FDA National Drug Code directory
 * http://www.fda.gov/Drugs/InformationOnDrugs/ucm142438.htm
 * http://www.fda.gov/downloads/Drugs/DevelopmentApprovalProcess/UCM070838.zip
+* http://www.fda.gov/ForIndustry/DataStandards/StructuredProductLabeling/ucm191017.htm
 
 # Pharmacogenomics
 * http://www.fda.gov/drugs/scienceresearch/researchareas/pharmacogenetics/ucm083378.htm
