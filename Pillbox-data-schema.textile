@@ -53,7 +53,7 @@
 **from_sis** __int(1)__ 
 **no_rxcui** __int(1)__ 
 **spl_id** __int(8)__ 
-**pri_key** __int(11)__ NOT NULL AUTO_INCREMENT,
+**pri_key** __int(11)__ 
 **rxstring_new** __varchar(2048)__ 
 **ingredients_new** __varchar(2048)__ 
 **spl_inactive_ing_new** __varchar(2048)__ 
