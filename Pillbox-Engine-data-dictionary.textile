@@ -33,35 +33,34 @@ Values supplied by the drug companies to FDA as part of the Structured Product L
 **marketing_act_code** __varchar(128)__ [SPL]
 **effective_time** __varchar(128)__ [SPL] Date the information in the label is effective
 **file_name** __varchar(128)__ [SPL] name of the xml file containing the label for the pill. Different from SetId
-**equal_product_code** __varchar(128)__ [SPL]
+**equal_product_code** __varchar(128)__ [SPL] Firms may use this value to indicate another firm's product they are repackaging or relabeling 
 **dosage_form** __varchar(128)__ 
 **document_type** __varchar(128)__ 
-**dea_schedule_code** __varchar(128)__ 
-**dea_schedule_name** __varchar(128)__ 
+**dea_schedule_code** __varchar(128)__ [SPL] Drug Enforcement Administration, Controlled Substance Schedule code for the pill, if the pill is scheduled
+**dea_schedule_name** __varchar(128)__ [SPL] Drug Enforcement Administration, Controlled Substance Schedule name for the pill, if the pill is scheduled
 **author_type** __varchar(128)__ 
-**author** __varchar(2048)__ 
+**author** __varchar(2048)__ [SPL] company submitting the labeling information for this pill to FDA. This company may be the manufacturer or a repackager/relabeler of another company's product
 **approval_code** __varchar(128)__ 
-**image_source** __varchar(128)__ 
-**splimage** __varchar(2048)__ 
-**has_image** __varchar(128)__ 
-**epc_match** __varchar(128)__ 
-**version_number** __varchar(128)__ 
-**laberer_code** __varchar(128)__ 
-**application_number** __varchar(128)__ 
-**updated** __varchar(128)__ 
-**stale** __varchar(128)__ 
-**new** __varchar(128)__ 
+**image_source** __varchar(128)__ If there is an image, the agency/program which took the picture of the pill
+**splimage** __varchar(2048)__ If there is an image, its filename
+**has_image** __varchar(128)__ Legacy field indicating a record has an image
+**epc_match** __varchar(128)__ Indicates the pill is listed as being a repackaged/relabeled version of another product
+**version_number** __varchar(128)__ Not yet implemented
+**laberer_code** __varchar(128)__ Not yet implemented
+**application_number** __varchar(128)__ Not yet implemented
+**updated** __varchar(128)__ Date record was last updated
+**stale** __varchar(128)__ The pill no longer has an active label. The product is no longer being actively marketed.
+**new** __varchar(128)__ The pill was added to the database at the most recent data process
 **has_image_new** _int(1)__ 
-**from_sis** __int(1)__ 
-**no_rxcui** __int(1)__ 
-**spl_id** __int(8)__ 
-**pri_key** __int(11)__ 
-**rxstring_new** __varchar(2048)__ 
-**ingredients_new** __varchar(2048)__ 
-**spl_inactive_ing_new** __varchar(2048)__ 
-**splcolor_new** __varchar(128)__ 
-**splshape_new** __varchar(128)__ 
-**splsize_new** __decimal(7,2)__ 
-**splscore_new** __int(2)__ 
-**splimprint_new** __varchar(64)__ 
-**pri_key**
+**from_sis** __int(1)__ Legacy field
+**no_rxcui** __int(1)__ Legacy field
+**spl_id** __int(8)__ Legacy field
+**pri_key** __int(11)__ Primary key added when the engine data is imported into the production system
+**rxstring_new** __varchar(2048)__ Composite value created when there is no RXSTRING value returned by the RxNorm API
+**ingredients_new** __varchar(2048)__ Composite ingredients values create when there is no ingredients value in the SPL
+**spl_inactive_ing_new** __varchar(2048)__ Modified inactive ingredients values
+**splcolor_new** __varchar(128)__ Combines the SPL and Pillbox color values. This is the value searched by the Pillbox website and API.
+**splshape_new** __varchar(128)__ SPL shape value except when there is a Pillbox value. This is the value searched by the Pillbox website and API.
+**splsize_new** __decimal(7,2)__ SPL size value except when there is a Pillbox value. This is the value searched by the Pillbox website and API.
+**splscore_new** __int(2)__ SPL score value except when there is a Pillbox value. This is the value searched by the Pillbox website and API.
+**splimprint_new** __varchar(64)__ Combines SPL and Pillbox imprint values. This is the value searched by the Pillbox website and API.
