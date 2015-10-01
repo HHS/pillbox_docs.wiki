@@ -1,0 +1,67 @@
+Values supplied by the drug companies to FDA as part of the Structured Product Labels are labeled [SPL]. All other values are added by the National Library of Medicine's (NLM) Pillbox or RxNorm datasets.
+
+**ID** __varchar(128)__ Unique identification assigned to each record by the engine.
+**Enabled** __varchar(128)__ 
+**created_at** __varchar(128)__ Date record was created in the engine
+**updated_at** __varchar(128)__ Date record was last updated by the engine
+**spp** __varchar(128)__ SETID-product code-part number - the three values needed to uniquely identify a product.
+**setid** __varchar(128)__ [SPL] SetId
+**splsize** __varchar(128)__ [SPL] size of the pill in millimeters
+**pillbox_size** __varchar(128)__ If NLM has an image of the pill and the size is different from the value given by the firm, the NLM value in millimeters goes here. 
+**splshape** __varchar(128)__ [SPL] The coded value describing the shape of the pill
+**splshape_text** __varchar(128)__ [SPL] The free text value describing the shape of the pill
+**pillbox_shape_text** __varchar(128)__ If NLM has an image of the pill and the shape is different from the value given by the firm, the NLM value goes here.
+**splscore** __varchar(128)__ [SPL] Score value for the pill
+**pillbox_score** __varchar(128)__ If NLM has an image of the pill and the score is different from the value given by the firm, the NLM value goes here.
+**splimprint** __varchar(128)__ [SPL] Text appearing on the pill
+**pillbox_imprint** __varchar(128)__ If NLM has an image of the pill and the imprint is different from the value given by the firm, the NLM value goes here.
+**splcolor** __varchar(128)__ [SPL] Coded value(s) for the color(s) of the pill
+**splcolor_text** __varchar(128)__ [SPL] Color(s) of the pill
+**pillbox_color_text** __varchar(128)__ If NLM has an image of the pill and the color is different from the value given by the firm, the NLM value(s) goes here.
+**spl_strength** __varchar(2048)__ [SPL] Active ingredients and the dosage amounts
+**spl_ingredients** __varchar(2048)__ [SPL] Active ingredients in the pill
+**spl_inactive_ing** __varchar(2048)__ [SPL] Inactive ingredients in the pill
+**source** __varchar(128)__ [SPL] Prescription, over-the-counter, homeopathic, veterinarian, remainder
+**rxtty** __varchar(128)__ RXTTY value from RxNorm API based on product code
+**rxstring** __varchar(2048)__ RXTSRING value from RxNorm API based on product code
+**rxcui** __varchar(128)__ RxNorm Concept Unique Identifier value from RxNorm API based on product code
+**product_code** __varchar(128)__ [SPL] the pill's product code
+**part_num** __varchar(128)__ [SPL] If the product is delivered in parts (ex: birth control multi-packs), the part number identifying the unique pill within the multi-pack
+**part_medicine_name** __varchar(2048)__ [SPL] If the product is delivered in parts (ex: birth control multi-packs), the name identifying the unique pill within the multi-pack
+**ndc9** __varchar(128)__ [SPL] 9-digit form of the National Drug Code for this pill. Does not include the packaging value.
+**medicine_name** __varchar(2048)__ [SPL] Name of the medciation
+**marketing_act_code** __varchar(128)__ [SPL]
+**effective_time** __varchar(128)__ [SPL] Date the information in the label is effective
+**file_name** __varchar(128)__ [SPL] name of the xml file containing the label for the pill. Different from SetId
+**equal_product_code** __varchar(128)__ [SPL]
+**dosage_form** __varchar(128)__ 
+**document_type** __varchar(128)__ 
+**dea_schedule_code** __varchar(128)__ 
+**dea_schedule_name** __varchar(128)__ 
+**author_type** __varchar(128)__ 
+**author** __varchar(2048)__ 
+**approval_code** __varchar(128)__ 
+**image_source** __varchar(128)__ 
+**splimage** __varchar(2048)__ 
+**has_image** __varchar(128)__ 
+**epc_match** __varchar(128)__ 
+**version_number** __varchar(128)__ 
+**laberer_code** __varchar(128)__ 
+**application_number** __varchar(128)__ 
+**updated** __varchar(128)__ 
+**stale** __varchar(128)__ 
+**new** __varchar(128)__ 
+**has_image_new** _int(1)__ 
+**from_sis** __int(1)__ 
+**no_rxcui** __int(1)__ 
+**spl_id** __int(8)__ 
+**pri_key** __int(11)__ 
+**rxstring_new** __varchar(2048)__ 
+**ingredients_new** __varchar(2048)__ 
+**spl_inactive_ing_new** __varchar(2048)__ 
+**splcolor_new** __varchar(128)__ 
+**splshape_new** __varchar(128)__ 
+**splsize_new** __decimal(7,2)__ 
+**splscore_new** __int(2)__ 
+**splimprint_new** __varchar(64)__ 
+**pri_key**
