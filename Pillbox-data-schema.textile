@@ -1,79 +1,65 @@
-h1. Schema
-
-h3. pillbox schema (definitions/descriptions?/SPL XPATHS will soon be added)
-
-`SETID` varchar(64) Uniquely identifies a group of SPL files (drug labels).
-`author_type` varchar(32) 
-`FILE_NAME` varchar(64) 
-`LABEL_EFFECTIVE_TIME` varchar(16) 
-`PRODUCT_CODE` varchar(16) 
-`NDC9` varchar(9) 
-`PART_NUM` smallint(6) 
-`MEDICINE_NAME` varchar(255) 
-`PART_MEDICINE_NAME` varchar(255) 
-`author` varchar(128) 
-`SPLIMPRINT` varchar(64) 
-`SPLCOLOR` varchar(32) 
-`SPLSCORE` int(2) 
-`SPLSHAPE` varchar(16) 
-`SPLSIZE` decimal(7,2) 
-`DEA_SCHEDULE_CODE` varchar(32) 
-`SPL_INACTIVE_ING` longtext,
-`NO_RXCUI` int(1) 
-`RXCUI` varchar(255) 
-`RXTTY` varchar(8) 
-`RXSTRING` varchar(512) 
-`image_id` varchar(255) 
-`HAS_IMAGE` int(1) 
-`INGREDIENTS` varchar(2048) 
-`FROM_SIS` int(1) 
-`SPL_INGREDIENTS` varchar(2048) 
-`PROD_MEDICINES_PRIKEY` int(10) unsigned 
-`DOSAGE_FORM` varchar(10) 
-`SPL_STRENGTH` varchar(2048) 
-`RXNORM_SOURCE` varchar(10) 
-`SPL_ID` int(8) 
-`source` varchar(20) 
-`document_type` varchar(64) 
-`ACTIVE_MOEITY` varchar(1024) 
-`MARKETING_ACT_CODE` varchar(16) 
-`APPROVAL_CODE` varchar(16) 
-`IMAGE_SOURCE` varchar(10)
-
-h3. trade_dress_change_log schema
-
-`SETID` varchar(64) 
-`NDC9` varchar(9) 
-`PART_NUM` smallint(6) 
-`SPLIMPRINT_old` varchar(64) 
-`SPLSHAPE_old` varchar(16) 
-`SPLCOLOR_old` varchar(32) 
-`SPLSIZE_old` decimal(7,2) 
-`SPLSCORE_old` int(2) 
-`SPLIMPRINT_new` varchar(64) 
-`SPLSHAPE_new` varchar(16) 
-`SPLCOLOR_new` varchar(32) 
-`SPLSIZE_new` decimal(7,2) 
-`SPLSCORE_new` int(2) 
-`runid` int(11) 
-`change_date` date 
-`image_id` varchar(255) 
-`new_id` varchar(9) 
-
-h3. color lookup schema
-
-`color_number` int(2) 
-`color` varchar(24) 
-`SPL_code` varchar(6) 
-`hex_value` varchar(6) 
-
-h3. DEA schedule lookup
-
-`DEA_SCHEDULE_CODE` varchar(6) 
-`DEA_schedule` varchar(8) 
-
-h3. shape lookup schema
-
-`shape_number` int(2) 
-`shape_type` varchar(24) 
-`SPL_code` varchar(6) 
+**ID** __varchar(128)__ 
+**Enabled** __varchar(128)__ 
+**created_at** __varchar(128)__ 
+**updated_at** __varchar(128)__ 
+**spp** __varchar(128)__ 
+**setid** __varchar(128)__ 
+**splsize** __varchar(128)__ 
+**pillbox_size** __varchar(128)__ 
+**splshape** __varchar(128)__ 
+**splshape_text** __varchar(128)__ 
+**pillbox_shape_text** __varchar(128)__ 
+**splscore** __varchar(128)__ 
+**pillbox_score** __varchar(128)__ 
+**splimprint** __varchar(128)__ 
+**pillbox_imprint** __varchar(128)__ 
+**splcolor** __varchar(128)__ 
+**splcolor_text** __varchar(128)__ 
+**pillbox_color_text** __varchar(128)__ 
+**spl_strength** __varchar(2048)__ 
+**spl_ingredients** __varchar(2048)__ 
+**spl_inactive_ing** __varchar(2048)__ 
+**source** __varchar(128)__ 
+**rxtty** __varchar(128)__ 
+**rxstring** __varchar(2048)__ 
+**rxcui** __varchar(128)__ 
+**product_code** __varchar(128)__ 
+**part_num** __varchar(128)__ 
+**part_medicine_name** __varchar(2048)__ 
+**ndc9** __varchar(128)__ 
+**medicine_name** __varchar(2048)__ 
+**marketing_act_code** __varchar(128)__ 
+**effective_time** __varchar(128)__ 
+**file_name** __varchar(128)__ 
+**equal_product_code** __varchar(128)__ 
+**dosage_form** __varchar(128)__ 
+**document_type** __varchar(128)__ 
+**dea_schedule_code** __varchar(128)__ 
+**dea_schedule_name** __varchar(128)__ 
+**author_type** __varchar(128)__ 
+**author** __varchar(2048)__ 
+**approval_code** __varchar(128)__ 
+**image_source** __varchar(128)__ 
+**splimage** __varchar(2048)__ 
+**has_image** __varchar(128)__ 
+**epc_match** __varchar(128)__ 
+**version_number** __varchar(128)__ 
+**laberer_code** __varchar(128)__ 
+**application_number** __varchar(128)__ 
+**updated** __varchar(128)__ 
+**stale** __varchar(128)__ 
+**new** __varchar(128)__ 
+**has_image_new** _int(1)__ 
+**from_sis** __int(1)__ 
+**no_rxcui** __int(1)__ 
+**spl_id** __int(8)__ 
+**pri_key** __int(11)__ NOT NULL AUTO_INCREMENT,
+**rxstring_new** __varchar(2048)__ 
+**ingredients_new** __varchar(2048)__ 
+**spl_inactive_ing_new** __varchar(2048)__ 
+**splcolor_new** __varchar(128)__ 
+**splshape_new** __varchar(128)__ 
+**splsize_new** __decimal(7,2)__ 
+**splscore_new** __int(2)__ 
+**splimprint_new** __varchar(64)__ 
+**pri_key**
