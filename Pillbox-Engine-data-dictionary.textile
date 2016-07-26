@@ -55,4 +55,3 @@ Values supplied by the drug companies to FDA as part of the Structured Product L
 **from_sis** __int(1)__ Legacy field
 **no_rxcui** __int(1)__ Legacy field
 **spl_id** __int(8)__ Legacy field
-**pri_key** __int(11)__ Primary key added when the engine data is imported into the production system
