@@ -56,11 +56,3 @@ Values supplied by the drug companies to FDA as part of the Structured Product L
 **no_rxcui** __int(1)__ Legacy field
 **spl_id** __int(8)__ Legacy field
 **pri_key** __int(11)__ Primary key added when the engine data is imported into the production system
-**rxstring_new** __varchar(2048)__ Composite value created when there is no RXSTRING value returned by the RxNorm API
-**ingredients_new** __varchar(2048)__ Composite ingredients values create when there is no ingredients value in the SPL
-**spl_inactive_ing_new** __varchar(2048)__ Modified inactive ingredients values
-**splcolor_new** __varchar(128)__ Combines the SPL and Pillbox color values. This is the value searched by the Pillbox website and API.
-**splshape_new** __varchar(128)__ SPL shape value except when there is a Pillbox value. This is the value searched by the Pillbox website and API.
-**splsize_new** __decimal(7,2)__ SPL size value except when there is a Pillbox value. This is the value searched by the Pillbox website and API.
-**splscore_new** __int(2)__ SPL score value except when there is a Pillbox value. This is the value searched by the Pillbox website and API.
-**splimprint_new** __varchar(64)__ Combines SPL and Pillbox imprint values. This is the value searched by the Pillbox website and API.
